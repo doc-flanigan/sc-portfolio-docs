@@ -8,7 +8,7 @@ sources:
   - https://robertsspaceindustries.com/en/comm-link/transmission/21350-FAQ-RSI-Discovery-Month
 lastVerified: 2026-10-09
 usage:
-  - starcitizenhelp.com /game-guides/rsi-discovery-month — entire guide
+  - starcitizenhelp.com /game-guides/rsi-discovery-month — entire guide (archived 2026-12-01: event ended Oct 20, see rsi-discovery-month-end-date)
   - starcitizenhelp.com /updates — 4.10.2 entry headline
   - freeflyevent.com /free-ships-right-now — "free ship rental right now" callout
 ---
