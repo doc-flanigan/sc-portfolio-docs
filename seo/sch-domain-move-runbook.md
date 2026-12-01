@@ -18,8 +18,8 @@ section and are folded into the steps below.
 
 1. **The Jan 1 phase-out redirects must not touch SCH.** highestfundedgame.com
    and o7meaning.com point at dayonecitizen.com URLs: o7meaning at dayone's
-   glossary (it already 308s to `/glossary#term-o7`), highestfundedgame at a
-   dayone URL still to be chosen (dayone has no funding page today). No
+   glossary (it already 308s to `/glossary#term-o7`), highestfundedgame at
+   **https://dayonecitizen.com/** (homepage; resolved in the follow-up below). No
    retiring domain may redirect to starcitizenhelp.com or help.dayonecitizen.com,
    so nothing chains through the move. Checked 2026-12-01: none does.
 2. **Recovery metric:** primary = average Google position for a fixed list of
@@ -42,6 +42,22 @@ section and are folded into the steps below.
    release-schedule check above.
 7. **Bing Site Move and Google Change of Address run the same morning**, both
    only after the redirects are verified with real page loads (step 4).
+
+**Follow-up from the SEO desk (2026-12-01, second pass):**
+- **P0.12 resolved:** highestfundedgame.com's Jan 1, 2027 redirect target is
+  **https://dayonecitizen.com/** (homepage). Only 5 clicks in 3 months, so no
+  new funding page. The desk fixes the "or starcitizenhelp.com" wording in its
+  own `seo-desk/phase-out.csv` (docs PR #2).
+- **Recovery metric is two fixed query groups, tracked separately** (see
+  `sch-move-baseline.md`): Group A = the 20 CCU-calculator + keybinds queries;
+  Group B = 10 queries for SCH's other high-impression guides (quantum travel,
+  in-game shops, adding friends, system requirements, error codes / 4226,
+  medical, call your ship), same 28-day window, page-filtered. Track both groups
+  at every checkpoint, plus total SCH clicks (old + new properties combined).
+  The recovery target applies to each group separately.
+- **Risk:** the Search Console API token keeps expiring (again on 2026-12-01,
+  so both lists were read from the web UI). That is why P0.10 (service-account
+  access) matters for 10 weeks of tracking.
 
 ## Why move voluntarily (decided 2026-10-02)
 
@@ -211,14 +227,16 @@ Doing this phase turns move day from "edit 25 files under pressure" into
   `contact@starcitizenhelp.com` on SCH's privacy, cookie and tools pages with
   `doc@dayonecitizen.com`. Mail forwarding was never set up for this domain.
 - [ ] **P0.10 Search Console service account** _(added 2026-12-01)_. Still
-  ungranted. Without it, recovery tracking needs a manual sign-in about every
-  7 days (the OAuth token had expired again on 2026-12-01).
+  ungranted. **Risk:** the API token keeps expiring (again on 2026-12-01), so
+  without the service account, 10 weeks of recovery tracking depends on a
+  manual sign-in about every 7 days.
 - [ ] **P0.11 Off-site links Doc controls** _(added 2026-12-01)_. RSI org page,
   Spectrum posts, Discord, YouTube descriptions.
 - [ ] **P0.12 Phase-out redirects avoid SCH** _(SEO desk review 2026-12-01)_.
   The Jan 1 phase-out (highestfundedgame, o7meaning and the rest) targets
   dayonecitizen.com URLs only, never starcitizenhelp.com or
-  help.dayonecitizen.com. Pick the dayone target for highestfundedgame.
+  help.dayonecitizen.com. **Resolved 2026-12-01:** highestfundedgame →
+  https://dayonecitizen.com/ (homepage).
 - [ ] **P0.13 Dec 30 release check** _(SEO desk review 2026-12-01)_. Check
   RSI's release schedule; if a patch is due on 5 January, move on the 6th.
 
@@ -230,8 +248,9 @@ Do it on a weekday morning, and **not during a Free Fly / IAE window** unless
 CIG's deadline forces it.
 
 1. **Snapshot baselines** (needed to judge recovery):
-   - **Primary:** re-pull the fixed 20-query list in `sch-move-baseline.md` for
-     the 28 days before move day and fill in its "Before move" row.
+   - **Primary:** re-pull both fixed query groups (A: 20 queries, B: 10
+     page-filtered queries) in `sch-move-baseline.md` for the 28 days before
+     move day, plus total SCH clicks, and fill in its "Before move" row.
    - `node gsc-mcp-server/report.mjs`
    - BWT search + AI Performance pages for starcitizenhelp.com (Chrome flow)
    - `node gsc-mcp-server/cta-report.mjs --days 28`
@@ -328,8 +347,9 @@ Address, reversing it costs more than waiting.
 - Week 1: email commrelay.fr asking them to update their link to the new host
   (the only external editorial link, P0.7). Doc sends it; it's outward-facing.
 - Weekly for 8 weeks, then at week 10 and month 6: **primary = average Google
-  position of the fixed 20-query list** in `sch-move-baseline.md`, old + new
-  Search Console properties summed. Also track combined Google + Bing clicks,
+  position of each fixed query group (A and B, judged separately)** in
+  `sch-move-baseline.md`, plus total SCH clicks, old + new Search Console
+  properties summed. Also track combined Google + Bing clicks,
   BWT AI citations and referral clicks. Secondary only: SCH clicks ÷
   (dayone + freeflyevent) clicks, since both controls move on their own in
   January. Expect a dip for weeks, not days.
@@ -340,6 +360,10 @@ Address, reversing it costs more than waiting.
   Address only associates the two sites for 180 days, and old AI citations
   need the 301s to keep resolving. Residual risk: the domain contains "Star
   Citizen"; if CIG asks, letting it lapse is the fallback.
+
+**Tracking risk:** the Search Console API token keeps expiring (again on
+2026-12-01). Without the P0.10 service account, every weekly checkpoint needs
+a manual sign-in, and a missed one leaves a gap in the 10-week record.
 
 **Recovery expectations (plan each engine separately):**
 - **Google** (clean 1:1, redirects live *before* Change of Address is filed):

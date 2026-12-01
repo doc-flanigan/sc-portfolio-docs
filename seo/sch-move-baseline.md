@@ -5,13 +5,18 @@ Primary recovery metric for the move of starcitizenhelp.com to help.dayonecitize
 
 ## Primary metric
 
-**Average Google position for the fixed list of 20 SCH non-brand queries below.**
-- The list is FIXED as of 2026-12-01. Do not add or swap queries later, or the before/after comparison breaks.
-- Report two numbers each time: the simple mean of the 20 per-query positions (primary) and the impression-weighted mean (reference).
-- **Always sum the old and new Search Console properties** (`sc-domain:starcitizenhelp.com` + `https://help.dayonecitizen.com/`). For each query, combine as an impression-weighted position across both properties, then average the 20.
+**Average Google position for two fixed query groups, tracked separately** (SEO desk follow-up, 2026-12-01):
+- **Group A:** the 20 SCH non-brand queries below (CCU calculator + keybinds).
+- **Group B:** 10 non-brand queries for SCH's other high-impression guides (quantum travel, in-game shops, adding friends, system requirements, error codes / 4226, medical, call your ship).
+- **Plus total SCH clicks**, old + new Search Console properties combined.
+
+The recovery target applies to **each group separately**: a recovered Group A does not excuse a lagging Group B.
+- Both lists are FIXED as of 2026-12-01. Do not add or swap queries later, or the before/after comparison breaks.
+- Report two numbers each time: the simple mean of the per-query positions in each group (primary) and the impression-weighted mean (reference).
+- **Always sum the old and new Search Console properties** (`sc-domain:starcitizenhelp.com` + `https://help.dayonecitizen.com/`). For each query, combine as an impression-weighted position across both properties, then average each group.
 - Brand queries excluded: anything matching `starcitizenhelp`, `star citizen help` or `starcitizen help` (2 rows in this window).
 
-## Fixed query list (pulled 2026-12-01)
+## Group A — fixed query list (pulled 2026-12-01)
 
 Source: Search Console web UI, `sc-domain:starcitizenhelp.com`, Search results, "28 days" (the latest 28 days of data on 2026-12-01, about Nov 2–29, 2026), web search, sorted by clicks. The API token had expired, so this was read from the UI.
 
@@ -40,15 +45,36 @@ Source: Search Console web UI, `sc-domain:starcitizenhelp.com`, Search results, 
 
 **Reference values for this window:** simple mean position **4.59**; impression-weighted **4.98**; the 20 queries = 580 clicks / 5,885 impressions. Whole property, same window: 2.07K clicks / 123K impressions / average position 6.3.
 
-**Caveat for reviewers:** 16 of the 20 queries are CCU-calculator terms that land on `/game-guides/ccu-chains`, and the other 4 on `/game-guides/keybinds`. The metric mostly tracks those two pages. That's where SCH's clicks are, but a move-day problem on other guides won't show here. Watch total clicks too.
+**Why Group B exists:** 16 of Group A's 20 queries are CCU-calculator terms that land on `/game-guides/ccu-chains`, and the other 4 on `/game-guides/keybinds`. Group A alone mostly tracks those two pages, so a move-day problem on other guides wouldn't show. Group B covers them.
+
+## Group B — fixed query list (pulled 2026-12-01)
+
+Source: the same Search Console view and window as Group A (`sc-domain:starcitizenhelp.com`, "28 days", about Nov 2–29, 2026; data last updated the same day), **filtered by page** (URL contains `/game-guides/<slug>`). Positions are that page's position for the query. On every checkpoint, pull each query with the same page filter on the old and the new host.
+
+Selection rule: each guide's top non-brand query by impressions among queries naming the guide's topic, plus a second query for the three guides with the most page impressions (quantum travel, error codes, system requirements). Skipped one off-topic long-tail question on the system-requirements page ("what intel hardware handles star citizen alpha with minimal stutters?", 139 impressions).
+
+| # | Query | Guide (`/game-guides/…`) | Clicks | Impressions | Position |
+|---:|---|---|---:|---:|---:|
+| 1 | star citizen how to quantum travel | how-to-quantum-travel | 0 | 322 | 7.7 |
+| 2 | star citizen quantum travel | how-to-quantum-travel | 0 | 287 | 6.8 |
+| 3 | star citizen code 4226 | error-codes | 1 | 141 | 9.1 |
+| 4 | star citizen transaction error authority error | error-codes | 0 | 81 | 4.7 |
+| 5 | star citizen system requirements | system-requirements | 1 | 117 | 11.5 |
+| 6 | star citizen pc requirements 2026 | system-requirements | 0 | 114 | 6.9 |
+| 7 | star citizen shop | in-game-shops-directory | 0 | 103 | 8.6 |
+| 8 | star citizen how to add friends | adding-friends-contacts | 2 | 77 | 4.2 |
+| 9 | star citizen medical bed tiers | medical-gameplay | 1 | 49 | 8.8 |
+| 10 | asop terminal | how-to-call-your-ship | 0 | 182 | 7.2 |
+
+**Reference values for this window:** simple mean position **7.55**; impression-weighted **7.59**; the 10 queries = 5 clicks / 1,473 impressions. Page totals in the same window: quantum travel 12 clicks / 12.8K impressions, error codes 88 / 9.72K, system requirements 53 / 9.58K, shops 99 / 9.31K, adding friends 31 / 5.35K, medical 9 / 4.48K, call your ship 5 / 2.43K. Other 4226 variants on the error-codes page ("code 4226 star citizen" 119 impressions, position 9.8; "star citizen error 4226" 62, 8.9) are not in the list.
 
 ## Move-day baseline (fill on move day, step 1)
 
-Re-pull the same 20 queries for the **28 days before move day** (about Dec 8, 2026 – Jan 4, 2027) and record them here as the "before" numbers. Today's numbers above are the reference only.
+Re-pull both groups for the **28 days before move day** (about Dec 8, 2026 – Jan 4, 2027) and record them here as the "before" numbers. Today's numbers above are the reference only. Positions are simple means (impression-weighted in brackets).
 
-| Window | Simple mean | Impression-weighted | Clicks (20 queries) | Notes |
+| Window | Group A position | Group B position | Total SCH clicks (old + new) | Notes |
 |---|---:|---:|---:|---|
-| Reference: ~Nov 2–29, 2026 | 4.59 | 4.98 | 580 | pulled 2026-12-01 |
+| Reference: ~Nov 2–29, 2026 | 4.59 (4.98) | 7.55 (7.59) | 2,070 | pulled 2026-12-01 |
 | Before move: 28 days to move day | | | | |
 | Week 2 | | | | |
 | Week 6 | | | | |
@@ -58,3 +84,8 @@ Re-pull the same 20 queries for the **28 days before move day** (about Dec 8, 20
 ## Secondary check (not the decision metric)
 
 SCH clicks ÷ (dayonecitizen.com + freeflyevent.com clicks), compared with the same ratio for the 4 weeks before the move. Secondary only, because both controls move on their own in January: dayone gets eight retiring domains redirecting in, referral-page work and Google Ads; freeflyevent spikes around Free Fly events. Report the hub from the URL-prefix property `https://dayonecitizen.com/`, not `sc-domain:dayonecitizen.com`, which also counts help.dayonecitizen.com.
+
+## Related decisions (SEO desk, 2026-12-01)
+
+- **P0.12 resolved:** highestfundedgame.com's Jan 1, 2027 redirect target is **https://dayonecitizen.com/** (homepage). It had only 5 clicks in 3 months, so no new funding page. No phase-out domain redirects to starcitizenhelp.com or help.dayonecitizen.com, so nothing in this baseline chains through the move.
+- **Tracking risk:** the Search Console API token keeps expiring (expired again on 2026-12-01; both lists were read from the web UI). Granting the service account (runbook P0.10) is what makes 10 weeks of checkpoints reliable.
