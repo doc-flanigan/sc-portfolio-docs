@@ -10,7 +10,7 @@ lastVerified: 2026-10-09
 usage:
   - starcitizenhelp.com /game-guides/rsi-discovery-month — entire guide (archived 2026-12-01: event ended Oct 20, see rsi-discovery-month-end-date)
   - starcitizenhelp.com /updates — 4.10.2 entry headline
-  - freeflyevent.com /free-ships-right-now — "free ship rental right now" callout
+  - (removed 2026-12-01) freeflyevent.com /free-ships-right-now, /is-star-citizen-free, /next-free-fly — rental callouts taken down; event ended Oct 20 (see rsi-discovery-month-end-date)
 ---
 
 Exact lines (CIG Spectrum announcement "Alpha 4.10.2 - RSI Discovery Month", 2026-10-09):

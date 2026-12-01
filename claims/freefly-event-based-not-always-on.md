@@ -14,6 +14,9 @@ usage:
   - freeflyevent.com / — homepage banner logic and copy
   - freeflyevent.com /is-star-citizen-free — core answer
   - freeflyevent.com /next-free-fly — event window framing
+  - freeflyevent.com /event-history — intro copy + Coramor / Captains of Industry rows (2026-12-01)
+  - freeflyevent.com /free-fly-schedule — 2026 windows table, FAQ, pattern section (2026-12-01)
+  - freeflyevent.com /llms.txt — Key facts line (2026-12-01)
   - bestspacesim.com /is-star-citizen-worth-it — Free Fly timing context in FAQ
   - bestspacesim.com /best-space-games — "best free space game" FAQ answer (event-window framing)
   - dayonecitizen.com /day-one-citizen/worth-buying — "try before buying" FAQ answer (event timing)

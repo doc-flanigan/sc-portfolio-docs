@@ -8,7 +8,7 @@ sources:
 lastVerified: 2026-10-10
 usage:
   - starcitizenhelp.com /game-guides/rsi-discovery-month — "How to get the free Centaurus rental" section
-  - freeflyevent.com /free-ships-right-now — rental callout
+  - (removed 2026-12-01) freeflyevent.com /free-ships-right-now — rental callout taken down; event ended Oct 20 (see rsi-discovery-month-end-date)
 ---
 
 Exact lines: "every pilot who completes the Constellation Rental Offer gets five days of
