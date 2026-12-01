@@ -7,8 +7,8 @@ sources:
 lastVerified: 2026-07-12
 usage:
   - freeflyevent.com /event-guide, /is-star-citizen-free, /glossary, /next-free-fly — bonus copy + CTAs
-  - dayonecitizen.com /glossary, /beyond-the-basics/redeem-codes — bonus copy (+ src/data/referral-bonus.ts); redeem-codes title, meta description + answer-first opening "one code that works for every new account" (2026-10-18)
-  - dayonecitizen.com /referral-code — bold answer + "what you get" + FAQ + verification log (2026-07-11 live enlist-page check)
+  - dayonecitizen.com /glossary, /beyond-the-basics/redeem-codes — bonus copy (+ src/data/referral-bonus.ts); redeem-codes now titled around redeem/gift codes; its referral mentions link to /referral-code (retitled 2026-12-01)
+  - dayonecitizen.com /referral-code — bold answer + "what you get" + FAQ + verification log (2026-07-11 live enlist-page check); hero "free account gets you the 50,000 UEC bonus" line, generator + referral-vs-redeem FAQs (2026-12-01)
   - dayonecitizen.com /referral-code/not-working — bonus copy + FAQ (2026-11-07)
   - dayonecitizen.com / (six-step path) + "Do this now" box on /day-one-citizen/buying-the-game — via src/data/day-one-steps.ts (added 2026-10-02)
   - screferralbonus.com /promo-codes — code-type table + "the one that pays" section + FAQ
