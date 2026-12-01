@@ -79,8 +79,7 @@ Summarized from [phase-out.csv](phase-out.csv). Click and impression evidence st
 Each site repo has its own `docs/seo-desk.md` with that site's to-dos:
 
 - `dayonecitizen-main`
+- `StarCitizenHelp` (https://github.com/doc-flanigan/StarCitizenHelp)
 - `freeflyevent-site`
 - `iheldtheline-site`
 - `bestspacesim-site`
-
-starcitizenhelp's repo wasn't found under doc-flanigan.
