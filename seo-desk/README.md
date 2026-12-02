@@ -68,6 +68,21 @@ Scott decided on Dec 1, 2026 to move starcitizenhelp.com 1:1 to help.dayonecitiz
 
 The network now has dayonecitizen.com, help.dayonecitizen.com (after Jan 5), freeflyevent, iheldtheline, and bestspacesim.
 
+## freeflyevent.com — live Dec 2, 2026
+
+Doc confirmed these Dec 2 weekly competitor-watch items are done and live (freeflyevent-site commit `258b922` on main, deployed and checked live). Each item: **258b922, 2026-12-02**.
+
+1. `/next-free-fly`: short answer block "Is Star Citizen free to play right now?" under the H1, built from the event calendar. It shows "Status checked against official RSI Comm-Links on December 2, 2026" (hand-set constant `FREE_FLY_STATUS_CHECKED`) and links to `/is-star-citizen-free`.
+2. `/next-free-fly` FAQ: "When is the next Star Citizen Free Fly in 2026?" became "When is the next Star Citizen Free Fly?", and "Will CitizenCon 2026 have a Free Fly?" became "Did CitizenCon 2026 have a Free Fly?" (ledger claim `citizencon-2026-not-held`). No forecast, no 2027 date, no Luminalia.
+3. `/event-history`: every row's source shows its comm-link number. Title unchanged ("Every Star Citizen Free Fly, 2022–2026"). Baseline for the next weekly watch: 1 click on 763 impressions, average position 12.0 (Competitor Watch Search Console, Nov 2–29, 2026). Compare clicks against this baseline next week.
+4. 2026 dates re-checked against comm-links on Dec 2, with no data changes: Coramor (20975, no exact dates; 21008 is only the HoverQuad referral promo), Captains of Industry Apr 9–20 (21053), DefenseCon May 14–27 (21147), Foundation Festival Jul 29–Aug 10 (21211), IAE Nov 13–27 (21389).
+
+No referral-bonus history block on freeflyevent.com. ReferralBonusCard only shows a live promo. Not doing; the hub (dayonecitizen.com) owns bonus history.
+
+## Competitor date disagreements (explained)
+
+DefenseCon 2956: comm-link 21147 says both "May 14 through May 27" and "May 15 through May 27"; schedule comm-link 21129 starts Day 1 on May 14, so freeflyevent.com keeps May 14–27. Free access was cancelled at launch and restored May 18, which likely explains starcitizenfreefly.com's "May 18–27". Explained difference, not a site error.
+
 ## Google Ads
 
 **Done Dec 1, 2026**
