@@ -3,6 +3,8 @@
 Scope: Google Ads customer 2699475048, campaign "IAE2956-demo" (24450348145), ad group "Referral code" (201882496013).
 Nothing was changed in Google Ads, GitHub, or any site. Repo was shallow-cloned read-only to /workspace/seo-desk/repos/dayonecitizen-main (commit 8f77a93, 2026-11-30).
 
+**Follow-up, Dec 2, 2026.** dayonecitizen-main PR #252 merged at 11:59 AM CT (merge commit c8597ac, head b05cb64). Doc confirmed it is live and passes production checks. Closed in section 5: title and H1, the 58-word answer block, FAQPage, the "What RSI says" box, checked-daily copy and the verification log, referral-bonus history, the buying-the-game anchor, paint-gift disclosure removal, the `/referral-code/not-working` fold-in, and the fan-site sentence. PR #249 is closed; the Dec 1 check landed on main as 5294d74; the workflow was fixed by PR #250.
+
 ## 1. Where the ads send people
 
 | Asset | Status | Final URL (UTMs trimmed) |
@@ -18,6 +20,8 @@ Nothing was changed in Google Ads, GitHub, or any site. Repo was shallow-cloned 
 
 No keyword-level final URLs and no ad-group-level sitelinks. All six enabled sitelinks are approved/eligible and return HTTP 200.
 Landing-page view, last 30 days: /referral-code (main ad) got 40 clicks, $37.48, 0 conversions. The how-to sitelink got 1 click. The not-working sitelink got 0 clicks.
+
+`/referral-code/not-working` (the Dec 1 final URL of the "Code Not Working?" sitelink) is live-redirected as of Dec 2, 2026: 308 to `/referral-code#not-working`, merged into `/referral-code`, and out of sitemap.xml and llms.txt. Live via dayonecitizen-main PR #252, c8597ac. Only `/referral-code` (plus `/de/referral-code`) has a referral-term title or H1.
 
 Ad group, last 30 days: 41 clicks, 502 impressions, $38.40, 0 conversions. Desktop: 22 clicks. Mobile: 19 clicks. Tablet: 0 clicks.
 
@@ -77,7 +81,7 @@ Pages on dayonecitizen.com ranking for queries containing "referral":
 
 ## 5. Prioritized changes
 
-1. **Make freshness real and consistent (daily).**
+1. **Make freshness real and consistent (daily).** **Done Dec 2, 2026 via dayonecitizen-main PR #252 (c8597ac).** Title: "Star Citizen Referral Code STAR-GCQJ-N6NC: +50K UEC (Dec 2026)". H1: "Star Citizen Referral Code: 50,000 UEC Bonus". The page says "Checked daily since December 1, 2026"; the verification log says earlier entries were spot checks. PR #249 is closed; the Dec 1 check landed on main as 5294d74; the workflow was fixed by PR #250.
    - Where: src/data/verification.ts (VERIFIED_ON / DISPLAY / MONTH), src/app/referral-code/page.tsx lines ~171, ~259-260, ~676 ("Re-checked monthly"), line ~628 ("checks daily"), the title/description built from VERIFIED_MONTH, and .github/workflows/referral-check.yml (MAX_AGE_DAYS: 30).
    - What: record each daily check so the visible date is today or yesterday. Make the workflow_dispatch path auto-merge, or let it commit straight to main, so a check is one click. Drop MAX_AGE_DAYS to 2. Say "Checked daily · last verified <date>" everywhere. Keep Article dateModified in sync with the check date. Don't hard-code a month in the title. Use "(2026)", or only show the month when VERIFIED_ON falls in the current month.
    - Ads side (needs Scott's OK; not changed): the headline "Verified This Month" and description "Verified monthly" contradict the "Code Checked Daily" callout. The keyword "star citizen referral code november 2026" is now out of date.
@@ -88,11 +92,11 @@ Pages on dayonecitizen.com ranking for queries containing "referral":
    - What: add a real email-verification screenshot or delete the block.
    - Why: unfinished content is a classic low-quality signal.
    - Expected effect: a small but cheap quality gain.
-3. **Strip expired event copy and the stale screenshot.**
+3. **Strip expired event copy and the stale screenshot.** **Done Dec 2, 2026 via dayonecitizen-main PR #252 (c8597ac)** for the referral-bonus history and the paint-gift disclosure. History cites comm-links 21008 (Coramor 2956, ended Feb 23, 2026), 21084 (DefenseCon 2956, ended May 27, 2026), and 21225 (Foundation Festival 2026, ended Aug 12, 2026). No IAE 2956 or Luminalia bonus, and none is forecast. Footer and /about affiliate disclosure no longer mention the recruit paint gift (ended Nov 28). The fan-site sentence is present. The cart-screenshot replacement in this item was not part of that ship, so it stays open.
    - Where: page.tsx step 4, lines ~366-405. Delete the hard-coded "IAE 2956 runs November 13 to 27, 2026" sentence. Rewrite the `ended` branch, which currently says "expected around IAE in late November". Remove or shrink the "welcome gift has ended" section. Replace getting-started-add-to-cart-citizen-starter-pack.jpg (old pack, $45) with a First Flight Pack cart shot.
    - Why: outdated time-bound claims hurt trust and relevance.
    - Expected effect: better landing page experience and fewer bounces.
-4. **Answer "do I have to buy anything?" in one plain line in the hero.**
+4. **Answer "do I have to buy anything?" in one plain line in the hero.** **Done Dec 2, 2026 via dayonecitizen-main PR #252 (c8597ac).** A 58-word answer block is at the top of `/referral-code`.
    - Where: page.tsx hero, under the code and CTA.
    - What: for example, "Free account gets the 50,000 UEC. To play, you need a game package (First Flight Pack, $60 list)." Simplify the FAQ answer to match.
    - Why: the ad promises "No Purchase Needed" and RSI's own enlist page frames UEC as earned after buying a package. A clear statement avoids a misleading-claim policy risk and matches the ad to the page.
@@ -109,12 +113,12 @@ Pages on dayonecitizen.com ranking for queries containing "referral":
    - Verify with Tag Assistant and the conversion action's "Recording conversions" status.
    - Note that this is a proxy conversion. Real signups happen on RSI and can't be tagged, so the RSI recruit count is the ground truth.
    - Why: it lets you judge whether the $1.50 cap pays, and later lets you use Max Conversions bidding.
-6. **Fix the cannibalisation (organic).**
+6. **Fix the cannibalisation (organic).** **Done Dec 2, 2026 via dayonecitizen-main PR #252 (c8597ac)** for the single anchor only: buying-the-game body links to `/referral-code` use "referral code guide". The redeem-codes retitle and the starcitizenhelp.com/enlist pointer in this item were not part of that ship, so they stay open.
    - Where: src/app/beyond-the-basics/redeem-codes/page.tsx (TITLE line 19, description, FAQ).
    - What: retitle it around redeem/gift/promo codes, for example "Star Citizen Redeem Codes (2026): Gift & Event Codes Explained". Keep the referral mention to one short FAQ that links to /referral-code with the anchor text "Star Citizen referral code". On starcitizenhelp.com/enlist, point the primary link and anchor to the hub page. If that page is being retired, 301 it to dayonecitizen.com/referral-code.
    - Why: the redeem-codes page outranks the real referral page (8.3 vs 22) for "star citizen referral code".
    - Expected effect: consolidate signals onto /referral-code. This is the planned one-canonical-page fix.
-7. **Cover the search terms you're paying for.**
+7. **Cover the search terms you're paying for.** **Done Dec 2, 2026 via dayonecitizen-main PR #252 (c8597ac).** FAQPage schema has 17 questions, including "Where do I enter a Star Citizen referral code?", "Can I add a referral code after signing up?", "Is there a referral bonus event right now?", and "What is the Star Citizen referral (enlistment) code?". HowTo has 6 steps. A "What RSI says" box quotes the RSI Referral Program FAQ (last edited Jul 27, 2026) and the live signup form (read Dec 2, 2026).
    - Where: page.tsx FAQ and the matching FAQPage JSON-LD (lines ~150-200).
    - What: add short Q&As for "What are Star Citizen referral rewards / the referral program?", "Is there a referral code generator or randomizer?" (no; any valid code gives the same 50,000 UEC), "Where do I find my own referral code?" (RSI account → Referral Program), and "Where are redeem codes?" (link to the redeem-codes page). Consider pointing the German empfehlungscode traffic at /de/referral-code.
    - Why: query-to-page relevance is part of landing page experience and helps organic long-tail rankings.
