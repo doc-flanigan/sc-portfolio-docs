@@ -7,7 +7,7 @@ sources:
   - https://robertsspaceindustries.com/en/comm-link/transmission/15069-Squadron-42-Behind-The-Scenes-Mark-Hamill
 lastVerified: 2026-07-03
 usage:
-  - iheldtheline.com /cast — cast grid card (+ /cast/mark-hamill detail)
+  - iheldtheline.com /cast — cast grid card, named in the /cast intro (2026-12-01) (+ /cast/mark-hamill detail); detail meta description 120–155 chars (2026-12-01)
   - iheldtheline.com /faq — cast FAQ entry
   - iheldtheline-site/src/data/cast.ts — canonical cast record
   - iheldtheline.com /42nd-squadron — Colton mention (moved from 42ndsquadron.com 2026-10-01)

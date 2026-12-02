@@ -5,12 +5,13 @@ status: verified
 sources:
   - https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman
   - https://support.robertsspaceindustries.com/hc/en-us/articles/360042914633-Where-can-I-download-Squadron-42
-lastVerified: 2026-10-20
+lastVerified: 2026-12-01
 usage:
   - iheldtheline.com (release-date, FAQ, worth-buying) — updated 2026-08-27; re-check other sites citing sq42-launch-window-2026
   - bestspacesim.com /is-star-citizen-a-scam — release-window context + FAQ (bestspacesim-site PR #5, 2026-10-02)
   - highestfundedgame.com / — "is Star Citizen released" FAQ (fundedgame-site PR #3, 2026-10-02)
   - iheldtheline.com — site-wide footer CTA line "Squadron 42 arrives Q2 2027…" (iheldtheline-site PR #10, 2026-10-02)
+  - iheldtheline.com /release-date — first-sentence answer + meta description, citing the Aug 27 letter and RSI KB "Where can I download Squadron 42?" (edited 2026-10-13, still "Q2 2027"; re-checked 2026-12-01)
 ---
 
 Exact phrase: "We have taken a look at the release windows at the start of 2027, and decided that Q2 provides a better time for Squadron 42 to release." Supersedes the 2026 target in sq42-launch-window-2026 and sq42-content-complete-may-2026-letter. Phrase as a window, never a date.

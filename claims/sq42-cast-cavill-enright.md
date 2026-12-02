@@ -6,7 +6,7 @@ sources:
   - https://robertsspaceindustries.com/comm-link/SCW/20401-API
 lastVerified: 2026-07-03
 usage:
-  - iheldtheline.com /cast — cast grid card (+ /cast/henry-cavill detail)
+  - iheldtheline.com /cast — cast grid card, named in the /cast intro (2026-12-01) (+ /cast/henry-cavill detail); detail meta description 120–155 chars (2026-12-01)
   - iheldtheline-site/src/data/cast.ts — canonical cast record
 ---
 

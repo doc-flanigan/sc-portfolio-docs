@@ -7,7 +7,7 @@ sources:
   - https://robertsspaceindustries.com/en/comm-link/transmission/14995-Monthly-Studio-Report-September-2015
 lastVerified: 2026-07-03
 usage:
-  - iheldtheline.com /cast — cast grid card (+ /cast/gary-oldman detail)
+  - iheldtheline.com /cast — cast grid card, named in the /cast intro (2026-12-01) (+ /cast/gary-oldman detail); detail meta description 120–155 chars (2026-12-01)
   - iheldtheline.com / — homepage Bishop speech reference
   - iheldtheline.com /bishops-speech — dedicated speech page (definition + FAQ)
   - iheldtheline-site/src/data/cast.ts — canonical cast record

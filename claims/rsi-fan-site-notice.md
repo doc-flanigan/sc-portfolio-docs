@@ -8,6 +8,7 @@ lastVerified: 2026-12-01
 usage:
   - dayonecitizen.com (all pages) — footer "Fan site disclaimer"
   - bestspacesim.com (all pages) — footer notice, same size as the other footer notices (2026-12-01)
+  - iheldtheline.com (all pages) — footer notice, same size as the other footer notices (2026-12-01)
 ---
 
 Added 2026-12-01 (Grok network audit, item 1 on dayone, iheldtheline and bestspacesim).

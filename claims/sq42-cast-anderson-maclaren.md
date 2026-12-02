@@ -7,7 +7,7 @@ sources:
   - https://robertsspaceindustries.com/en/comm-link/transmission/15179-Gillian-Anderson-Interview
 lastVerified: 2026-07-03
 usage:
-  - iheldtheline.com /cast — cast grid card (+ /cast/gillian-anderson detail)
+  - iheldtheline.com /cast — cast grid card, named in the /cast intro (2026-12-01) (+ /cast/gillian-anderson detail); detail meta description 120–155 chars (2026-12-01)
   - iheldtheline-site/src/data/cast.ts — canonical cast record
 ---
 

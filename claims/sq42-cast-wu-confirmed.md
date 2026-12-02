@@ -6,7 +6,7 @@ sources:
   - https://www.gamespress.com/en-US/Cloud-Imperium-Games-Reveals-Over-an-Hour-of-Star-Studded-Space-Advent
 lastVerified: 2026-07-03
 usage:
-  - iheldtheline.com /cast — cast grid card (+ /cast/sophie-wu detail)
+  - iheldtheline.com /cast — cast grid card, named in the /cast intro (2026-12-01) (+ /cast/sophie-wu detail); detail meta description 120–155 chars (2026-12-01)
   - iheldtheline-site/src/data/cast.ts — canonical cast record
 ---
 

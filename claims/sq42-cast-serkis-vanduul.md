@@ -6,7 +6,7 @@ sources:
   - https://robertsspaceindustries.com/comm-link/SCW/20401-API
 lastVerified: 2026-07-03
 usage:
-  - iheldtheline.com /cast — cast grid card (+ /cast/andy-serkis detail)
+  - iheldtheline.com /cast — cast grid card, named in the /cast intro (2026-12-01) (+ /cast/andy-serkis detail); detail meta description 120–155 chars (2026-12-01)
   - iheldtheline.com /vanduul — Vanduul faction page
   - iheldtheline-site/src/data/cast.ts — canonical cast record
 ---

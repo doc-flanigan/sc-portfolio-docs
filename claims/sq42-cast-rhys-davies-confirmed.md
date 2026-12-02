@@ -7,7 +7,7 @@ sources:
   - https://robertsspaceindustries.com/en/comm-link/press/15180-This-Video-Game-Has-The-Greatest-Cast-Imaginable
 lastVerified: 2026-07-03
 usage:
-  - iheldtheline.com /cast — cast grid card (+ /cast/john-rhys-davies detail)
+  - iheldtheline.com /cast — cast grid card, named in the /cast intro (2026-12-01) (+ /cast/john-rhys-davies detail); detail meta description 120–155 chars (2026-12-01)
   - iheldtheline-site/src/data/cast.ts — canonical cast record
 ---
 
