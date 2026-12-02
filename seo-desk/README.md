@@ -83,6 +83,28 @@ No referral-bonus history block on freeflyevent.com. ReferralBonusCard only show
 
 DefenseCon 2956: comm-link 21147 says both "May 14 through May 27" and "May 15 through May 27"; schedule comm-link 21129 starts Day 1 on May 14, so freeflyevent.com keeps May 14–27. Free access was cancelled at launch and restored May 18, which likely explains starcitizenfreefly.com's "May 18–27". Explained difference, not a site error.
 
+## starcitizenhelp.com — live Dec 2, 2026
+
+Doc confirmed the deploy is live and was checked live on Dec 2, 2026.
+
+Commit `e54666a`, 2026-12-02:
+
+1. `/enlist` moved off "star citizen referral code". Title "Star Citizen Sign-Up Bonus: How the 50,000 UEC Works", H1 "How the Star Citizen sign-up bonus works". Links to dayonecitizen.com/referral-code. No 301 (that waits until after the Jan 5, 2027 move to help.dayonecitizen.com). Shows the shared "Code last verified" date (Dec 1, 2026 at deploy), "Verified daily. No purchase needed.", and the free-account / game-package note.
+2. `/game-guides/star-citizen-redeem-codes` no longer targets referral terms: code box, referral table row, referral FAQs and their FAQPage entries removed; one paragraph links to the hub.
+3. `/game-guides/ccu-chains` and `/game-guides/keybinds` have a plain-anchor "New to Star Citizen?" box linking to `/getting-started`, with no referral anchors.
+4. `/getting-started` Free Fly link anchor is "Is a Free Fly running right now?" (still points to freeflyevent.com/next-free-fly).
+5. UTM conflict resolved by skipping: no new UTM tags.
+
+The sitewide referral bar label and llms.txt no longer use the head term.
+
+Commit `6ef7180`, 2026-12-02:
+
+6. `/game-guides/referral-codes-explained` retitled "Star Citizen Signup Codes: Does It Matter Whose You Use?" (title, H1, meta, FAQPage question names). Body and URL unchanged.
+
+The exact phrase "star citizen referral code" no longer appears on the SCH pages, llms.txt or sitemap checked live Dec 2. dayonecitizen.com/referral-code is the only network page targeting it.
+
+Next weekly competitor watch: compare clicks and average position for `/enlist`, `/game-guides/star-citizen-redeem-codes` and `/game-guides/referral-codes-explained` against Nov 2–29, 2026, and check that Google has picked up the new titles.
+
 ## Google Ads
 
 **Done Dec 1, 2026**
