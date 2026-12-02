@@ -19,7 +19,7 @@ Shared rules for every Star Citizen site (from Scott's SEO desk, Dec 1 2026):
 - Scott checks the code daily. All copy, meta, schema, and ads must say "checked daily" / "verified daily", never "monthly". Show a visible "last verified" date driven from one source.
 - Live Google Ads copy (keep site wording consistent): headline "Verified Daily"; callout "Code Checked Daily"; callouts "50,000 UEC Signup Bonus", "Free Starter Guides", "Unofficial Fan Guide", "Plain-English Steps". The ad says "No Purchase Needed", so pages must plainly say a free account gets the bonus and playing needs a game package.
 - [dayonecitizen.com/referral-code](https://dayonecitizen.com/referral-code) is the one canonical referral page. No other page or site should target "star citizen referral code"; link to it instead.
-- Hub = dayonecitizen.com. Keep: starcitizenhelp.com (moves 1:1 to help.dayonecitizen.com on Jan 5, 2027; the old domain keeps redirecting), freeflyevent.com, iheldtheline.com, bestspacesim.com. Redirect after Jan 1, 2027: highestfundedgame, o7meaning, o7citizen, pledgemeaning, verifytheverse, screferralreward, screferralbonus (targets in the table below and in [phase-out.csv](phase-out.csv)). 42ndsquadron.com's 308 to iheldtheline.com has been live since Oct 1, 2026 (verified Dec 1, 2026). No retiring domain may redirect to starcitizenhelp.com or help.dayonecitizen.com.
+- Hub = dayonecitizen.com. Keep: starcitizenhelp.com (moves 1:1 to help.dayonecitizen.com on Jan 5, 2027; the old domain keeps redirecting), freeflyevent.com, iheldtheline.com, bestspacesim.com, verifytheverse.com (the live Verify the Verse Q&A app). Redirect after Jan 1, 2027: highestfundedgame, o7meaning, o7citizen, pledgemeaning, screferralreward, screferralbonus (targets in the table below and in [phase-out.csv](phase-out.csv)). 42ndsquadron.com's 308 to iheldtheline.com has been live since Oct 1, 2026 (verified Dec 1, 2026). No retiring domain may redirect to starcitizenhelp.com or help.dayonecitizen.com.
 - Expired events: Free Fly ended Nov 27, 2026. Remove dated "upcoming" claims that have passed.
 - Unofficial fan site. Don't add claims that aren't already true.
 
@@ -36,7 +36,7 @@ Shared rules for every Star Citizen site (from Scott's SEO desk, Dec 1 2026):
 | o7meaning.com | Redirect after Jan 1, 2027. Already 308s to dayonecitizen.com's glossary (`/glossary#term-o7`). |
 | pledgemeaning.com | Redirect after Jan 1, 2027. Pledge vs purchase. The hub already covers the topic. |
 | 42ndsquadron.com | 308 redirect has been live since Oct 1, 2026 and was verified Dec 1, 2026 (`/` to https://iheldtheline.com/42nd-squadron, `/odin-system` to https://iheldtheline.com/odin-system). Squadron 42 and Odin pages that overlap iheldtheline.com. |
-| verifytheverse.com | Redirect after Jan 1, 2027. No independent traffic. |
+| verifytheverse.com | Keep. Live Q&A app (repo sc-ask); ask.dayonecitizen.com 308s here. Do not redirect or phase out. |
 | o7citizen.com | Redirect after Jan 1, 2027. Same glossary topic as o7meaning.com. No independent traffic. |
 | screferralreward.com | Redirect after Jan 1, 2027. Built for the referral term, with no traffic. Must not compete with the hub page. |
 | screferralbonus.com | Redirect after Jan 1, 2027. Same canonical referral page as screferralreward.com. No traffic. |
@@ -56,7 +56,6 @@ Summarized from [phase-out.csv](phase-out.csv). Click and impression evidence st
 | o7meaning.com | redirect | dayonecitizen.com's glossary (it already 308s there: https://dayonecitizen.com/glossary#term-o7) |
 | pledgemeaning.com | redirect | https://dayonecitizen.com/day-one-citizen/pledge-vs-purchase |
 | 42ndsquadron.com | redirect | 308 live since Oct 1, 2026, verified Dec 1, 2026: https://iheldtheline.com/42nd-squadron and https://iheldtheline.com/odin-system |
-| verifytheverse.com | redirect | https://dayonecitizen.com/ |
 | o7citizen.com | redirect | The same glossary target as o7meaning.com, then the hub |
 | screferralreward.com | redirect | The canonical referral page on dayonecitizen.com |
 | screferralbonus.com | redirect | The same canonical referral page on dayonecitizen.com |
