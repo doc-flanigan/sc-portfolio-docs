@@ -105,6 +105,11 @@ The exact phrase "star citizen referral code" no longer appears on the SCH pages
 
 Next weekly competitor watch: compare clicks and average position for `/enlist`, `/game-guides/star-citizen-redeem-codes` and `/game-guides/referral-codes-explained` against Nov 2–29, 2026, and check that Google has picked up the new titles.
 
+## verifytheverse.com
+
+- RSI unofficial fan-site sentence: fixed in code (sc-ask 6406534), pending deploy. 2026-12-02. The footer already said the site was unofficial, in different wording ("Not affiliated with Cloud Imperium Games or Roberts Space Industries"). `src/app/layout.tsx` now uses the network-standard sentence. Committed locally only; not deployed.
+- Bing: add verifytheverse.com (Doc).
+
 ## Google Ads
 
 **Done Dec 1, 2026**
