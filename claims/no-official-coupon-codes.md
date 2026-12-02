@@ -9,7 +9,7 @@ lastVerified: 2026-09-21
 usage:
   - screferralbonus.com /promo-codes — code-type table + "dead end" section + FAQ
   - dayonecitizen.com /referral-code — "promo or coupon codes" FAQ
-  - dayonecitizen.com /referral-code/not-working — 'what a referral code does not do' + FAQ (2026-11-07)
+  - dayonecitizen.com /referral-code#not-working — folded in 2026-12-02 (old /referral-code/not-working page 308s here); the promo/discount FAQ now says a referral code does not lower the price
 ---
 
 Phrased deliberately as an absence-of-documentation claim (what the official pages
