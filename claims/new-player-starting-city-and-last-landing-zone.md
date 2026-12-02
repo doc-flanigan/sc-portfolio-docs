@@ -4,7 +4,7 @@ claim: "On first load into Stanton a new player chooses a starting city (New Bab
 status: verified
 sources:
   - https://support.robertsspaceindustries.com/hc/en-us/articles/360025028633-Getting-Started-in-the-Verse
-lastVerified: 2026-10-18
+lastVerified: 2026-11-09
 usage:
   - dayonecitizen.com /day-one-citizen/first-launch — starting-city choice + bedlog wake-up location
   - dayonecitizen.com /day-one-citizen/getting-around — four-city section

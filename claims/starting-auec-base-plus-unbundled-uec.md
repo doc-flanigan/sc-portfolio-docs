@@ -4,7 +4,7 @@ claim: "A player's starting aUEC for a patch (when they have no aUEC to carry ov
 status: verified
 sources:
   - https://support.robertsspaceindustries.com/hc/en-us/articles/360006492734-Currencies-of-Star-Citizen-UEC-aUEC-REC-Store-Credit
-lastVerified: 2026-10-18
+lastVerified: 2026-11-09
 usage:
   - dayonecitizen.com /day-one-citizen/first-launch — starting-money copy (base 20,000 + UEC not bundled with a package)
   - dayonecitizen.com /day-one-citizen/first-day — starting aUEC line (base 20,000 plus referral bonus)

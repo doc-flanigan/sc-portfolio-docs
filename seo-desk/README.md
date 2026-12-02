@@ -30,7 +30,7 @@ Shared rules for every Star Citizen site (from Scott's SEO desk, Dec 1 2026):
 | dayonecitizen.com | Hub. Holds the one canonical referral page at `/referral-code`, plus redeem codes, next wipe, and tools. |
 | starcitizenhelp.com | Keep. The network's traffic engine: in-game help guides (CCU chains and keybinds lead). Moves 1:1 to help.dayonecitizen.com on Jan 5, 2027 (fallback Jan 6; same paths). The old domain keeps redirecting indefinitely. |
 | freeflyevent.com | Keep. Free-fly funnel. Almost all clicks are on the homepage for "star citizen free fly" and variants. |
-| iheldtheline.com | Keep. Squadron 42 funnel. Hold for the next SQ42 news cycle; `/odin-system` needs a click fix. |
+| iheldtheline.com | Keep. Squadron 42 funnel. Hold for the next SQ42 news cycle; `/odin-system` needs a click fix (but 13,616 of its 13,874 impressions were one spam query, "odiniv.space -odin188"; see phase-out.csv). |
 | bestspacesim.com | Keep. Comparison funnel (Star Citizen vs Elite Dangerous and related pages). Small, still working. |
 | highestfundedgame.com | Redirect after Jan 1, 2027. Funding-tracker topic with too little traffic for its own domain. Target is a dayonecitizen.com URL (exact page pending Scott). |
 | o7meaning.com | Redirect after Jan 1, 2027. Already 308s to dayonecitizen.com's glossary (`/glossary#term-o7`). |
