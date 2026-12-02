@@ -8,7 +8,6 @@ lastVerified: 2026-09-27
 usage:
   - starcitizenhelp.com /updates — current-patch header + 4.10.1 entry + RELEASE_FACTS FAQ
   - dayonecitizen.com /day-one-citizen/next-wipe — next-wipe answer + "did 4.10.1 wipe" answer (no)
-  - bestspacesim.com /is-star-citizen-a-scam, /is-star-citizen-worth-it, /star-citizen — "current live build" copy
 ---
 
 **SUPERSEDED 2026-10-09 by current-alpha-version-4-10-2** (kept as history because "did

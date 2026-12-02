@@ -17,8 +17,9 @@ usage:
   - freeflyevent.com /event-history — intro copy + Coramor / Captains of Industry rows (2026-12-01)
   - freeflyevent.com /free-fly-schedule — 2026 windows table, FAQ, pattern section (2026-12-01)
   - freeflyevent.com /llms.txt — Key facts line (2026-12-01)
-  - bestspacesim.com /is-star-citizen-worth-it — Free Fly timing context in FAQ
+  - bestspacesim.com /is-star-citizen-worth-it — Free Fly timing context in FAQ (five-window wording 2026-12-01)
   - bestspacesim.com /best-space-games — "best free space game" FAQ answer (event-window framing)
+  - bestspacesim.com /, /star-citizen, /star-citizen-vs — five-window Free Fly line in FAQ + body copy (2026-12-01)
   - dayonecitizen.com /day-one-citizen/worth-buying — "try before buying" FAQ answer (event timing)
   - dayonecitizen.com /free-fly-events — event listing intro
 ---

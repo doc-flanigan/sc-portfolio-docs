@@ -13,7 +13,7 @@ usage:
   - dayonecitizen.com /day-one-citizen/buying-the-game — "20,000 aUEC as of Alpha 4.10.3" line
   - dayonecitizen.com /day-one-citizen/first-launch — "20,000 aUEC as of Alpha 4.10.3" line
   - dayonecitizen.com /de/lohnt-sich-star-citizen — current-version text + FAQ (German)
-  - bestspacesim.com /is-star-citizen-a-scam, /is-star-citizen-worth-it, /star-citizen — "current live build" copy
+  - bestspacesim.com /is-star-citizen-a-scam, /is-star-citizen-worth-it, /star-citizen — "current live build" copy (sole build claim on these pages since 2026-12-01; 4.10.1/4.10.2 usage removed)
   - StarCitizenHelp-live/src/data/patch-status.ts — LIVE_VERSION
 ---
 

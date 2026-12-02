@@ -11,7 +11,6 @@ usage:
   - starcitizenhelp.com /updates — current-patch header + 4.10.2 entry + RELEASE_FACTS FAQ
   - starcitizenhelp.com /game-guides/rsi-discovery-month — "arrived with Alpha 4.10.2" line
   - dayonecitizen.com /day-one-citizen/next-wipe — next-wipe answer + "did 4.10.2 wipe" answer (no)
-  - bestspacesim.com /is-star-citizen-a-scam, /is-star-citizen-worth-it, /star-citizen — "current live build" copy
   - StarCitizenHelp-live/src/data/patch-status.ts — LIVE_VERSION
 ---
 
