@@ -27,7 +27,7 @@ Shared rules for every Star Citizen site (from Scott's SEO desk, Dec 1 2026):
 
 | Site | Role |
 |---|---|
-| dayonecitizen.com | Hub. Holds the one canonical referral page at `/referral-code`, plus redeem codes, next wipe, and tools. `/referral-code/not-working` is live-redirected (308 to `/referral-code#not-working`, merged into `/referral-code`, out of sitemap.xml and llms.txt; live Dec 2, 2026 via dayonecitizen-main PR #252, c8597ac). |
+| dayonecitizen.com | Hub. Holds the one canonical referral page at `/referral-code`, plus redeem codes, next wipe, and tools. `/referral-code` was reworked and is live (dayonecitizen-main PR #252, c8597ac, Dec 2, 2026). `/referral-code/not-working` returns 308 to `/referral-code#not-working` (folded into the main page). |
 | starcitizenhelp.com | Keep. The network's traffic engine: in-game help guides (CCU chains and keybinds lead). Moves 1:1 to help.dayonecitizen.com on Jan 5, 2027 (fallback Jan 6; same paths). The old domain keeps redirecting indefinitely. |
 | freeflyevent.com | Keep. Free-fly funnel. Almost all clicks are on the homepage for "star citizen free fly" and variants. |
 | iheldtheline.com | Keep. Squadron 42 funnel. Hold for the next SQ42 news cycle. `/odin-system`, Sep 1 to Nov 28, 2026: 13,869 impressions and 2 clicks; spam query "odiniv.space -odin188" was 13,616 impressions and 1 click, so real demand is 253 impressions and 1 click. Confirmed in GSC on Dec 1, 2026. |
@@ -40,6 +40,12 @@ Shared rules for every Star Citizen site (from Scott's SEO desk, Dec 1 2026):
 | o7citizen.com | Redirect after Jan 1, 2027. Same glossary topic as o7meaning.com. No independent traffic. |
 | screferralreward.com | Redirect after Jan 1, 2027. Built for the referral term, with no traffic. Must not compete with the hub page. |
 | screferralbonus.com | Redirect after Jan 1, 2027. Same canonical referral page as screferralreward.com. No traffic. |
+
+## Monday Dec 7, 2026 — /referral-code
+
+- (a) Confirm "Code last verified" shows a date after December 1, 2026. If it doesn't, flag it for Doc as the daily referral check failing.
+- (b) Compare /referral-code clicks, impressions and average position for "star citizen referral code" against the Dec 1 audit baseline (141 impressions, position 21.9 for the page; 71 impressions, position 22 for the query), and check that Google shows the new title.
+- (c) Check whether the buying-the-game anchors have been made consistent. Report only, no fix.
 
 ## Redirect plan after Jan 1, 2027
 
