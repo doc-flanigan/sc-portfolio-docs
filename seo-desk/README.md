@@ -107,7 +107,7 @@ Next weekly competitor watch: compare clicks and average position for `/enlist`,
 
 ## verifytheverse.com
 
-- RSI unofficial fan-site sentence: fixed in code (sc-ask 6406534), pending deploy. 2026-12-02. The footer already said the site was unofficial, in different wording ("Not affiliated with Cloud Imperium Games or Roberts Space Industries"). `src/app/layout.tsx` now uses the network-standard sentence. Committed locally only; not deployed.
+- RSI unofficial fan-site sentence: LIVE 2026-12-02 (sc-ask 6406534). The live footer shows the network-standard sentence. The old "Not affiliated with Cloud Imperium Games or Roberts Space Industries" wording is gone.
 - Bing: add verifytheverse.com (Doc).
 
 ## Google Ads
