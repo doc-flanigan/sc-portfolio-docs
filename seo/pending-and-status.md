@@ -1,5 +1,14 @@
 # Technical SEO Checklist — Status Per Site
 
+> **SUPERSEDED 2026-12-01 (Grok audit, docs item 4). Do not use this file for current status.**
+> It was last updated 2026-05-17 and is out of date. Current sources:
+> - `STATUS.md` in sc-portfolio: network state and open items.
+> - `npm run deep-diag` and `npm run site-health` in sc-portfolio (weekly GitHub Action, Discord digest): sitemaps, JSON-LD, OG tags, titles, links, redirects on every site.
+> - `seo-desk/README.md` and `seo-desk/phase-out.csv` in this repo: Grok's per-site keep/redirect calls with Search Console numbers.
+> - `seo/audit-2026-12-01.md` in this repo: the Dec 1, 2026 audit and what each site PR fixed.
+>
+> The checklist below is kept for history only.
+
 Updated: 2026-05-17. Check off items as completed. Open a session in sc-portfolio root to update this file.
 
 ## Legend

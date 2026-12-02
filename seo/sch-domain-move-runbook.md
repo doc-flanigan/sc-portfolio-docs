@@ -319,6 +319,20 @@ CIG's deadline forces it.
      had never crawled them as of 10/29. Held until move day so the canonical
      doesn't need a second repoint. Keep them as pages (no 301) so dayone's
      Beyond the Basics flow still works for readers.
+   - **Out of date as of 2026-12-01 (Grok audit; Search Console Nov 1–28):**
+     Google now crawls and shows dayone's Beyond the Basics guides.
+     `/beyond-the-basics/shops-directory` had 6,162 impressions,
+     `/inventory-management` 5,795, `/adding-friends` 2,043 and
+     `/quantum-travel` 1,001. Note these four are not the three pages named in
+     the 10/29 decision above. URL Inspection (Dec 1) also shows Google ignores
+     the keybinds cross-domain canonical: its googleCanonical is the dayone URL,
+     not the SCH one.
+   - **Decide before move day:** for each dayone guide that duplicates an SCH
+     guide (the three above plus any of these four), choose a cross-domain
+     canonical (Google may ignore it, as with keybinds) or a 301 to the
+     `help.dayonecitizen.com` page (breaks dayone's Beyond the Basics flow for
+     readers). List the duplicates first. This note does not change the move
+     date or the plan.
    - **Glossary (P0.8):** the SCH glossary PR is already merged (target mid-December, decision 5). On move day, confirm redirects for both
      `starcitizenhelp.com/glossary` and `help.dayonecitizen.com/glossary`
      straight to `https://dayonecitizen.com/glossary` (keep `?q=`; browsers
