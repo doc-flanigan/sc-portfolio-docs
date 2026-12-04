@@ -121,6 +121,7 @@ Pages on dayonecitizen.com ranking for queries containing "referral":
    - Why: the redeem-codes page outranks the real referral page (8.3 vs 22) for "star citizen referral code".
    - Expected effect: consolidate signals onto /referral-code. This is the planned one-canonical-page fix.
 7. **Cover the search terms you're paying for.** **Partly confirmed live Dec 2, 2026 via PR #252 (c8597ac).** One FAQPage with 17 Questions, and a "What RSI says" box quoting RSI ("Anyone registering with your personal code will automatically get 50,000 UEC…"). Not confirmed: the named extra questions from the original recommendation, and a HowTo with 6 steps. The live check found 7 JSON-LD blocks, all of which parse.
+   As of commit 3c69059 the FAQPage has 19 questions, including "Is an invite code the same as a referral code?" and "What is the RSI referral program?". Those two were not part of the Dec 2 check.
    - Where: page.tsx FAQ and the matching FAQPage JSON-LD (lines ~150-200).
    - What: add short Q&As for "What are Star Citizen referral rewards / the referral program?", "Is there a referral code generator or randomizer?" (no; any valid code gives the same 50,000 UEC), "Where do I find my own referral code?" (RSI account → Referral Program), and "Where are redeem codes?" (link to the redeem-codes page). Consider pointing the German empfehlungscode traffic at /de/referral-code.
    - Why: query-to-page relevance is part of landing page experience and helps organic long-tail rankings.
@@ -149,6 +150,7 @@ PR #252 (squash commit c8597acd49ff09d46cecc30ef0e4347ce56986b3, 2026-12-02 17:5
 5. Conversion tracking: not confirmed.
 6. Cannibalisation: buying-the-game anchors are not confirmed (open item B). Redeem-codes retitle is already recorded as done Dec 1, 2026, PR #247. SCH `/enlist` is already recorded live Dec 2, 2026, commit e54666a.
 7. Search-term coverage: partly covered. One FAQPage with 17 Questions and the "What RSI says" RSI quote are confirmed. The named extra questions and a HowTo with 6 steps are not confirmed.
+   As of commit 3c69059 the FAQPage has 19 questions, including "Is an invite code the same as a referral code?" and "What is the RSI referral program?". Those two were not part of the Dec 2 check.
 8. Small technical polish: not confirmed.
 
 Open items, recorded only:
