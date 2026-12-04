@@ -71,6 +71,16 @@ Where we are clearer: our page quotes RSI's two wordings side by side and says t
 
 Organic and AI: a public web search for "star citizen referral code" on Dec 4 did not return spacecombat.gg or dayonecitizen.com in the results that came back. RSI's Referral Program FAQ did. Searching the site name does surface `spacecombat.gg/referral/`. ChatGPT, Perplexity, Copilot, and Google AI Overviews were not queried, so this note does not claim they cite or ignore that site. Paid overlap is the evidence we have: they are in the same auction.
 
+### Their claims vs RSI's own pages
+
+Folded in from the earlier Dec 3 draft (branch `seo-desk/ads-search-terms-2026-12-03`).
+
+- RSI's Referral Program FAQ says anyone registering with a personal code "will automatically get 50,000 UEC". RSI's signup page says the UEC is earned "after buying a game package". spacecombat.gg uses only the second reading. Our page quotes both.
+- The "10× the old 5,000" and "mirrored into aUEC after each wipe" claims are not on the RSI pages that could be read. RSI's FAQ says only that a later-added code may delay the credit. Treat both as unverified.
+- The reward ladder's point thresholds and the "1,042" top tier could not be matched to the fetched text of RSI's Referral Program page. Unverified.
+- Perplexity returned a bot challenge (403) in that earlier pass, so AI-answer presence stays unchecked.
+- Other pages a web search surfaced for the head term: screfcode.com (a rewards-ladder page and a promo-code page, each showing its own code) and karolinger.games (a starter guide with its own code), plus RSI's own Referral Program FAQ.
+
 ## 4. Ad copy ideas (suggestion only)
 
 Not applied. Headlines are 30 characters or fewer. Descriptions are 90 or fewer.
@@ -93,3 +103,12 @@ Descriptions:
 | Redeem codes are gifts, not this. Any real referral code pays the same 50,000 UEC. | 82 |
 
 The first description matches the hero. The second covers "redeem codes", "codes", and "invite code" without a new keyword.
+
+## 5. Status after this note and next checks
+
+- Done Dec 3 on dayonecitizen.com/referral-code: the "invite code" and "What is the RSI referral program?" FAQs (3c69059, live), plus an "Already signed up? Find your situation" section and a "ship on its own is not the game" warning (8f6eb63, built, push pending Doc's OK). These close the first two gaps in section 2.
+- Still open: the redeem-codes page opening line (section 2, third gap).
+- Dec 7 weekly run: pull Search Console for the referral queries by page, check the "Code last verified" date, and check whether the redeem-codes page still wins "star citizen referral code".
+- Doc to check manually: Google and Bing results and AI answers (ChatGPT, Perplexity, Copilot, AI Overviews) for "star citizen referral code". Organic and AI presence of spacecombat.gg is unverified.
+- Doc to check in the Ads UI: who made the Dec 1 10:44 AM goal change (not in the API change log).
+- Advertiser verification and campaign end: Dec 20, 2026.
