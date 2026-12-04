@@ -16,6 +16,8 @@ usage:
   - dayonecitizen.com /referral-code — "how to apply" 24-hour caveat
   - dayonecitizen.com /referral-code#not-working — "Can I add a referral code after signing up?" FAQ + JSON-LD (2026-12-02; folded in from the old /referral-code/not-working page)
   - dayonecitizen.com /de/referral-code — 24-Stunden-Fenster note (German)
+  - dayonecitizen.com /referral-code — "Is an invite code the same as a referral code?" FAQ + JSON-LD (2026-12-03, 3c69059)
+  - dayonecitizen.com /referral-code#already-signed-up — four-case "Already signed up? Find your situation" cards (2026-12-03, 8f6eb63)
   - starcitizenhelp.com /game-guides/referral-codes-explained — "when you have to enter it" + retroactive-application FAQ
   - starcitizenhelp.com /enlist — reminder, Important box, existing-account FAQ + JSON-LD (2026-10-02; previously contradicted itself with "cannot be added to existing accounts")
   - dayonecitizen.com /day-one-citizen/worth-buying — "try before you buy" enter code at signup or within about 24 hours (added 2026-10-02)

@@ -7,6 +7,7 @@ sources:
 lastVerified: 2026-09-21
 usage:
   - dayonecitizen.com /referral-code — "is it legit / who benefits" clarification + "What are the referral rewards?" FAQ + JSON-LD (2026-12-01)
+  - dayonecitizen.com /referral-code — "What is the RSI referral program?" FAQ + JSON-LD (2026-12-03, 3c69059)
   - screferralbonus.com /about-the-bonus — "does the referrer get part of my bonus" FAQ
   - starcitizenhelp.com /game-guides/referral-codes-explained — "what the person who gave you the code gets" + referrer FAQ
   - starcitizenhelp.com /enlist — referral card description, package FAQ + JSON-LD, "what we get" bullet (2026-10-02)
