@@ -5,6 +5,8 @@ Nothing was changed in Google Ads, GitHub, or any site. Repo was shallow-cloned 
 
 **Follow-up, Dec 2, 2026.** dayonecitizen-main PR #252 was squash-merged as c8597acd49ff09d46cecc30ef0e4347ce56986b3 at 2026-12-02 17:59 UTC. Vercel production deployment dpl_Ds1vN1Zx6BCUGszcRqxqGYHLzn3X serves it. Claude Code checked the live page Dec 2, and all 10 checks passed. Confirmed: `/referral-code/not-working` returns 308 to `/referral-code#not-working`; title "Star Citizen Referral Code STAR-GCQJ-N6NC: +50K UEC (Dec 2026)"; one H1 "Star Citizen Referral Code: 50,000 UEC Bonus"; 7 JSON-LD blocks, all parse, one FAQPage with 17 Questions; a "What RSI says" box quoting RSI ("Anyone registering with your personal code will automatically get 50,000 UEC…"); "Checked daily since December 1, 2026"; bonus-history links to comm-links 21008, 21084, and 21225; no console errors; all 22 internal links resolve; `/discord` is a 307 to the Discord invite. Not confirmed by that check: a 58-word answer block, the verification-log spot-check note, paint-gift disclosure removal, the fan-site sentence, and a single buying-the-game anchor. Per-item status is at the end.
 
+**Later, Dec 3, 2026.** As of dayonecitizen-main commit 3c69059 (pushed Dec 3; build and Vercel passed; live page checked Dec 3), the FAQPage has 19 questions. The two added after the Dec 2 check are "Is an invite code the same as a referral code?" and "What is the RSI referral program?". They were not part of the Dec 2 check.
+
 ## 1. Where the ads send people
 
 | Asset | Status | Final URL (UTMs trimmed) |
