@@ -81,7 +81,7 @@ Pages on dayonecitizen.com ranking for queries containing "referral":
 
 ## 5. Prioritized changes
 
-1. **Make freshness real and consistent (daily).** **Partly confirmed live Dec 2, 2026 via PR #252 (c8597ac).** Title: "Star Citizen Referral Code STAR-GCQJ-N6NC: +50K UEC (Dec 2026)". H1: "Star Citizen Referral Code: 50,000 UEC Bonus". The page says "Checked daily since December 1, 2026". Not confirmed: the verification log's spot-check note, and that the visible "Code last verified" date moved past December 1, 2026 (open item A). PR #249, commit 5294d74, and PR #250 are not confirmed by this live check.
+1. **Make freshness real and consistent (daily).** **Partly confirmed live Dec 2, 2026 via PR #252 (c8597ac).** Title: "Star Citizen Referral Code STAR-GCQJ-N6NC: +50K UEC (Dec 2026)". H1: "Star Citizen Referral Code: 50,000 UEC Bonus". The page says "Checked daily since December 1, 2026". Not confirmed: the verification log's spot-check note. Open item A: "Code last verified" stays December 1, 2026 until Doc runs the manual referral-check workflow after checking the code. Confirmed: that workflow works as designed (PR #250 / 2945c57; 5294d74 was the Dec 1 bump). The daily schedule does not bump the date. It is not a CI failure. Freshness risk: the page says "checked daily", so the date must move at least every 2 days or the copy is wrong.
    - Where: src/data/verification.ts (VERIFIED_ON / DISPLAY / MONTH), src/app/referral-code/page.tsx lines ~171, ~259-260, ~676 ("Re-checked monthly"), line ~628 ("checks daily"), the title/description built from VERIFIED_MONTH, and .github/workflows/referral-check.yml (MAX_AGE_DAYS: 30).
    - What: record each daily check so the visible date is today or yesterday. Make the workflow_dispatch path auto-merge, or let it commit straight to main, so a check is one click. Drop MAX_AGE_DAYS to 2. Say "Checked daily · last verified <date>" everywhere. Keep Article dateModified in sync with the check date. Don't hard-code a month in the title. Use "(2026)", or only show the month when VERIFIED_ON falls in the current month.
    - Ads side (needs Scott's OK; not changed): the headline "Verified This Month" and description "Verified monthly" contradict the "Code Checked Daily" callout. The keyword "star citizen referral code november 2026" is now out of date.
@@ -140,7 +140,7 @@ Pages on dayonecitizen.com ranking for queries containing "referral":
 
 PR #252 (squash commit c8597acd49ff09d46cecc30ef0e4347ce56986b3, 2026-12-02 17:59 UTC; Vercel dpl_Ds1vN1Zx6BCUGszcRqxqGYHLzn3X) was checked live Dec 2. All 10 checks passed. Coverage below uses only that check, plus records already on file for the redeem-codes retitle (PR #247) and SCH `/enlist` (e54666a).
 
-1. Freshness: partly covered. Title, H1, and "Checked daily since December 1, 2026" are confirmed. The daily "Code last verified" date moving past December 1, the verification-log spot-check note, and the PR #249 / 5294d74 / PR #250 workflow are not confirmed.
+1. Freshness: partly covered. Title, H1, and "Checked daily since December 1, 2026" are confirmed. The verification-log spot-check note is not confirmed. Confirmed: the PR #249 / 5294d74 / PR #250 workflow works as designed. The date bumps only when Doc runs the manual workflow after checking the code. See open item A.
 2. Screenshot placeholder: not confirmed.
 3. Expired event copy: partly covered. Bonus-history links to comm-links 21008, 21084, and 21225 are confirmed. No-IAE / no-Luminalia wording, paint-gift disclosure removal, the fan-site sentence, and the cart screenshot are not confirmed.
 4. Plain purchase answer in the hero: not confirmed.
@@ -151,6 +151,6 @@ PR #252 (squash commit c8597acd49ff09d46cecc30ef0e4347ce56986b3, 2026-12-02 17:5
 
 Open items, recorded only:
 
-A. At 3:34 PM CT Dec 2 the page still said "Code last verified: December 1, 2026". The daily referral check either hadn't run yet or didn't commit. Monday's run (Dec 7, 2026) watches it.
+A. The date bumps only when Doc checks STAR-GCQJ-N6NC on the live RSI enlist page and then runs the manual referral-check workflow (workflow_dispatch). That run commits the new date to main as Doc and Vercel deploys. The daily schedule (14:17 UTC) does not check RSI and does not bump the date. It only reads VERIFIED_ON in src/data/verification.ts and opens a "Referral code check due" issue when the date is more than 2 days old (and closes it when fresh). Scheduled runs on Dec 2 and Dec 3 both succeeded. Manual runs: Dec 1 only (2 runs). On Dec 3, dayonecitizen.com/referral-code and /api/referral-verified still showed "December 1, 2026" (verifiedOn 2026-12-01, cadence daily). That is expected until Doc runs the manual workflow again. This is not a CI failure. It is a freshness risk: the page says "checked daily", so the date must move at least every 2 days or the copy is wrong.
 
 B. https://dayonecitizen.com/day-one-citizen/buying-the-game (src/app/day-one-citizen/buying-the-game/page.tsx in dayonecitizen-main) still links to /referral-code with four different anchor texts. The fix is already on the dayonecitizen-main work prompt. Make no separate task or idea for it.

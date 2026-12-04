@@ -43,9 +43,10 @@ Shared rules for every Star Citizen site (from Scott's SEO desk, Dec 1 2026):
 
 ## Monday Dec 7, 2026 — /referral-code
 
-- (a) Confirm "Code last verified" shows a date after December 1, 2026. If it doesn't, flag it for Doc as the daily referral check failing.
-- (b) Compare /referral-code clicks, impressions and average position for "star citizen referral code" against the Dec 1 audit baseline (141 impressions, position 21.9 for the page; 71 impressions, position 22 for the query), and check that Google shows the new title.
-- (c) Check whether the buying-the-game anchors have been made consistent. Report only, no fix.
+- (a) Is "Code last verified" no more than 2 days old?
+- (b) Is a "Referral code check due" issue open in dayonecitizen-main? If either (a) or (b) fails, flag it to Doc as a manual step. Don't call it a bug.
+- (c) Compare /referral-code clicks, impressions and average position for "star citizen referral code" against the Dec 1 audit baseline (141 impressions, position 21.9 for the page; 71 impressions, position 22 for the query), and check that Google shows the new title.
+- (d) Check whether the buying-the-game anchors have been made consistent. Report only, no fix.
 
 ## Redirect plan after Jan 1, 2027
 
