@@ -13,6 +13,14 @@ review, 2026-12-01). On **30 December** check RSI's release schedule; if a patch
 is due on 5 January, move on the 6th.
 **Reviewed by the SEO desk (Grok) on 2026-12-01.** Its decisions are in the next
 section and are folded into the steps below.
+**Reviewed again by Doc on 2026-12-13** (Grok's second pass). Those decisions are
+in the section after it and are folded in too.
+**One source of truth:** this runbook. `ops/sch-domain-move-plan-2026-12.md` in
+`sc-portfolio` was the 2026-12-01 review packet; it now only points here.
+
+**Redirect codes:** every redirect in this runbook is permanent. Vercel domain
+redirects and Next.js `permanent: true` both send **308**; Google and Bing treat
+301 and 308 the same. The runbook writes **301/308** for both.
 
 ## SEO desk review decisions (2026-12-01)
 
@@ -22,6 +30,12 @@ section and are folded into the steps below.
    **https://dayonecitizen.com/** (homepage; resolved in the follow-up below). No
    retiring domain may redirect to starcitizenhelp.com or help.dayonecitizen.com,
    so nothing chains through the move. Checked 2026-12-01: none does.
+   **Update 2026-12-13:** highestfundedgame (live 2 Dec), o7meaning and
+   42ndsquadron are already redirecting. Only **4 micro-domains** are left for
+   Jan 1: `pledgemeaning.com`, `o7citizen.com`, `screferralreward.com`,
+   `screferralbonus.com`. Together they had **1 click in 91 days**
+   (`seo-desk/phase-out.csv`), and all point at dayonecitizen.com, never at SCH.
+   So Jan 1 and Jan 5 don't overlap.
 2. **Recovery metric:** primary = average Google position for a fixed list of
    SCH's top 20 non-brand queries (`sch-move-baseline.md`). The clicks ratio to
    dayone + freeflyevent is a secondary check only, because dayone changes in
@@ -38,6 +52,7 @@ section and are folded into the steps below.
    contains "Star Citizen". If CIG asks, letting it lapse is the fallback.
 5. **Glossary retirement (P0.8):** merged by mid-December so it's re-crawled
    before the holidays. Freeze SCH content for the 2 weeks before move day.
+   _Status 2026-12-13: both PRs are open and green, not merged (see P0.8)._
 6. **Move day** stays Tue 5 Jan 2027 (fallback Wed 6 Jan), with the 30 December
    release-schedule check above.
 7. **Bing Site Move and Google Change of Address run the same morning**, both
@@ -58,6 +73,39 @@ section and are folded into the steps below.
 - **Risk:** the Search Console API token keeps expiring (again on 2026-12-01,
   so both lists were read from the web UI). That is why P0.10 (service-account
   access) matters for 10 weeks of tracking.
+
+## Doc's review decisions (2026-12-13)
+
+1. **Redirects are pure Vercel domain-level 308s.** `starcitizenhelp.com` **and**
+   `www.starcitizenhelp.com` each get a Vercel domain redirect **straight to
+   `https://help.dayonecitizen.com`** (path kept). No chain `www` → apex →
+   `help`. The old-host and `www` code redirects in SCH's `next.config.ts` are
+   removed (SCH PR, staged 2026-12-13), so the host move lives in one place.
+   **Accepted cost:** the ~15 special-case URLs (tranche-1 slugs that go to
+   dayone, numeric `/game-guides/1`–`12`, `/glossary`) take **2 hops** from the
+   old host (domain 308, then the path rule on the new host). That's better than
+   split-host redirect bugs.
+2. **No rebrand on move day.** The site stays **"StarCitizenHelp"**; only the
+   ".com" goes. Navbar, footer, `/about` and `llms.txt` say "StarCitizenHelp",
+   and `/about` + `llms.txt` add "Formerly at starcitizenhelp.com" once the site
+   runs on the new host. Any rebrand waits **60–90 days after the move** (P0.14).
+3. **JSON-LD (WebSite):** `name: "StarCitizenHelp"`, `url` = the site URL
+   (`https://help.dayonecitizen.com` after the flip),
+   `alternateName: ["StarCitizenHelp.com", "Day One Citizen Help"]`, and
+   `isPartOf` → `https://dayonecitizen.com`. **Never** put the old,
+   redirecting domain in `sameAs`.
+4. **Missed old-domain references** are added to P0.1 (gamelog rules + bug
+   report, IndexNow fallback, `.env.example`, `gen-sources`). The guide-drift
+   workflow gets fixed before the 22 Dec freeze.
+5. **Search Console + Bing:** two URL-prefix properties are added **before** 5
+   Jan (P0.16). The new sitemap is submitted **before** Change of Address; the
+   old sitemap stays submitted. Bing Site Move is a required step (about 1,059
+   Bing clicks a month).
+6. **Checks after every change:** `site-health` + `deep-diag` after **each**
+   domain or redirect change (step 4b).
+7. **GitHub burst safety:** move-day PRs are pre-staged and built ahead of
+   time, workspace scripts accept both hosts early, and move day merges one
+   repo at a time (P0.17).
 
 ## Why move voluntarily (decided 2026-10-02)
 
@@ -152,14 +200,41 @@ Doing this phase turns move day from "edit 25 files under pressure" into
   - `scripts/indexnow.mjs` already reads `NEXT_PUBLIC_SITE_URL`; just check it.
   - **Check it's a pure refactor:** build before and after, diff the generated
     HTML for every route, and expect **zero diff**. Ship it as a PR in
-    `StarCitizenHelp-live`.
+    `doc-flanigan/StarCitizenHelp` (`StarCitizenHelp-live/` is only the local
+    folder name in the workspace).
+  - **Missed in PR #62 (found 2026-12-13, staged in the SCH pre-move PR):**
+    - [ ] `src/lib/gamelog/rules.ts:18`: system-requirements source link → `${SITE_URL}`.
+    - [ ] `src/lib/gamelog/bugReport.ts:9`: bug-report header → `${SITE_HOST}`.
+    - [ ] `scripts/indexnow.mjs:14` `FALLBACK_HOST` → the shared default.
+    - [ ] `.env.example`: no hardcoded value; says to leave it unset until move day.
+    - [ ] `package.json` `gen-sources` argument →
+      `help.dayonecitizen.com,starcitizenhelp.com` (the docs repo's
+      `claims/gen-sources.mjs` now accepts a list, so ledger usage lines under
+      either host still count), and `src/data/page-sources.generated.json`
+      `domain` regenerated, not hand-edited.
+    - The default address now lives only in SCH's `site.config.mjs`, read by
+      `src/lib/site.ts`, `next.config.ts` and `scripts/indexnow.mjs`.
 - [x] **P0.2 Make `next.config.ts` host redirects generic.** _(PR #62)_ Today: www → apex
   (`:10-11`) and `star-citizen-help.vercel.app` → apex (`:20-21`), both
   hardcoded. Prepare (but don't enable) a rule set keyed on SITE_URL. When
   SITE_URL is not starcitizenhelp.com, every `starcitizenhelp.com` /
-  `www.starcitizenhelp.com` / vercel.app host 301s `/:path*` → `SITE_URL/:path*`.
-- [ ] **P0.3 Renewal:** set starcitizenhelp.com to auto-renew, multi-year if
-  the registrar allows it. The old domain carries the 301s, the backlinks, and
+  `www.starcitizenhelp.com` / vercel.app host 301/308s `/:path*` → `SITE_URL/:path*`.
+  - **Superseded 2026-12-13 (Doc's decision 1):** the old apex and `www` are
+    redirected by **Vercel domain redirects** (308) straight to
+    `https://help.dayonecitizen.com`, so the code rules for those two hosts are
+    removed in the SCH pre-move PR. Checked 2026-12-13: `www.starcitizenhelp.com`
+    already has a Vercel domain 308 to the apex, so removing the code rule
+    changes nothing today. The `star-citizen-help.vercel.app` → `SITE_URL` code
+    rule **stays** (it's a guard, not part of the move).
+- [ ] **P0.3 Renewal — HARD BLOCKER before cutover.** Vercel shows
+  `renew: false` for starcitizenhelp.com because Vercel is only its DNS, not its
+  registrar; the registrar is GoDaddy. GoDaddy mail shows auto-renew on and a
+  1-year renewal on 2026-05-10, so the next renewal is about **2027-05-10**
+  (from Doc's mail, 2026-12-09; not checked in the GoDaddy account). **Before 5
+  Jan, Doc confirms in GoDaddy that auto-renew is on and the payment card is
+  current, and extends it multi-year.** Don't cut over until that's confirmed.
+  Original note: set starcitizenhelp.com to auto-renew, multi-year if
+  the registrar allows it. The old domain carries the 301/308s, the backlinks, and
   `contact@starcitizenhelp.com` mail (`mailto:` in PrivacyPolicy, CookiePolicy,
   `views/Tools.tsx:632`). **Keep it renewed and redirecting for as long as the
   network runs** (SEO desk review 2026-12-01). Residual risk: the name itself
@@ -169,8 +244,8 @@ Doing this phase turns move day from "edit 25 files under pressure" into
   Google's docs):** yes. The tool covers moves from one domain or subdomain to
   another, including hosts like `m.example.com`. It does **not** cover path
   moves (`/help/`), and it doesn't move subdomains *under the source* unless
-  each is submitted too (SCH has none besides `www`, which already 301s).
-  Re-confirm in GSC on move day. If GSC still refuses, the fallback is 301s +
+  each is submitted too (SCH has none besides `www`, which already 301/308s).
+  Re-confirm in GSC on move day. If GSC still refuses, the fallback is 301/308s +
   sitemaps + Request Indexing on the top 20 URLs.
 - [ ] **P0.6 Fan-site notice + disclosure travel with the pages.** The
   disclaimer must stay "open, obvious, readily seen" on every page of the new
@@ -191,7 +266,7 @@ Doing this phase turns move day from "edit 25 files under pressure" into
   - Only external link worth keeping: **commrelay.fr** (French SC community).
     Outreach after the move (Phase 2).
   - The rest are low-value: star-hangar.com (reseller), shortcutposters.com,
-    showu.net, accountshark.net. Leave them alone. No disavow needed; the 301s
+    showu.net, accountshark.net. Leave them alone. No disavow needed; the 301/308s
     carry them.
   - Takeaway: external link equity is negligible, so links are not a reason
     to delay or reshape the move. Re-export the list in the step 1 baseline.
@@ -223,6 +298,15 @@ Doing this phase turns move day from "edit 25 files under pressure" into
     the homepage `SearchAction` that targets `/glossary?q=`, the sitemap entry
     and the `llms.txt` line. Any in-body "see the glossary" links become plain
     links to dayonecitizen.com/glossary.
+  - **Status 2026-12-13: built, not merged.** dayone PR #256 (adds the
+    missing terms, 324 total) and SCH PR #117 (deletes `/glossary` and its
+    pointers; tooltips read `dayonecitizen.com/api/glossary` at build time with
+    a committed snapshot) are open with passing builds.
+    `src/app/glossary/page.tsx` is still on SCH `main`. **Plan: merge dayone
+    #256 first, then SCH #117, both before the 22 Dec freeze** (target ~15 Dec),
+    one repo at a time. Open question for Doc: after #117 merges,
+    `starcitizenhelp.com/glossary` 404s until move day unless SCH gets a
+    `/glossary` → `https://dayonecitizen.com/glossary` redirect now.
 - [ ] **P0.9 Contact email** _(added 2026-12-01)_. Replace
   `contact@starcitizenhelp.com` on SCH's privacy, cookie and tools pages with
   `doc@dayonecitizen.com`. Mail forwarding was never set up for this domain.
@@ -239,6 +323,40 @@ Doing this phase turns move day from "edit 25 files under pressure" into
   https://dayonecitizen.com/ (homepage).
 - [ ] **P0.13 Dec 30 release check** _(SEO desk review 2026-12-01)_. Check
   RSI's release schedule; if a patch is due on 5 January, move on the 6th.
+- [ ] **P0.14 Keep the name "StarCitizenHelp"** _(Doc, 2026-12-13)_. Navbar
+  aria-label, footer copyright, `/about` (2 places) and the `llms.txt` header say
+  "StarCitizenHelp" instead of "StarCitizenHelp.com". `/about` and `llms.txt`
+  show "Formerly at starcitizenhelp.com" only once the site runs on the new host.
+  JSON-LD as in Doc's decision 3. Staged in the SCH pre-move PR. No rebrand
+  until 60–90 days after the move.
+- [ ] **P0.15 RSI site-name check** _(Doc, 2026-12-13)_. Before move day,
+  re-read RSI's Fan Site policy and confirm that it restricts only the **domain
+  name**, not a site's **display name** such as "StarCitizenHelp". If it also
+  covers site names, decide the name before 5 Jan instead of keeping it.
+- [ ] **P0.16 Search Console + Bing set up before 5 Jan** _(Doc, 2026-12-13)_.
+  - Add **two URL-prefix properties** in GSC:
+    `https://www.starcitizenhelp.com/` (Change of Address doesn't cover
+    subdomains, so `www` gets its own Change of Address) and
+    `https://help.dayonecitizen.com/` (auto-verifies through the
+    `sc-domain:dayonecitizen.com` Domain property).
+  - Keep the old sitemap submitted in GSC for the whole move.
+  - Add + verify `help.dayonecitizen.com` in Bing Webmaster Tools ahead of time,
+    so Site Move runs the same morning (Bing is about 1,059 clicks a month).
+  - Record the 28-day GSC baseline in `sch-move-baseline.md` (done 2026-12-13
+    with Doc's figures for Nov 10–Dec 9).
+- [ ] **P0.17 GitHub burst safety: pre-stage move day** _(Doc, 2026-12-13)_.
+  GitHub's abuse detection suspended the account on 2026-10-18, and move day
+  touches several repos. So:
+  - Open each move-day PR ahead of time, numbered, with `npm run build`
+    passing and a "why" body: dayone (keybinds + guide canonicals → new host),
+    freeflyevent (body links), sc-portfolio (workspace scripts, step 7), docs
+    (ledger usage lines, STATUS/CLAUDE tables). Target: all open by 30 Dec.
+  - Make workspace scripts accept **both** hosts before move day where they
+    can (site-health, deep-diag, indexnow-all, source-watch-agent and the
+    gsc-mcp-server scripts; 17 files in sc-portfolio name starcitizenhelp.com
+    as of 2026-12-13), so move day only flips which host is primary.
+  - On move day, merge **one repo at a time**, a few minutes apart, after Doc's
+    OK on each. Stop at the first account-level GitHub error.
 
 ---
 
@@ -258,14 +376,25 @@ CIG's deadline forces it.
 2. **Add the domain:** add `help.dayonecitizen.com` to Vercel project
    `star-citizen-help` (prj_tQVBlOddENyn3EmYyHJW7cm3cfVH). DNS is automatic on
    Vercel DNS. Wait for the cert.
-3. **Flip the env:** in Vercel Production, set
-   `NEXT_PUBLIC_SITE_URL=https://help.dayonecitizen.com`. Enable the P0.2
-   redirect rules. Redeploy production.
+3. **Flip the env and the domains:** in Vercel Production, set
+   `NEXT_PUBLIC_SITE_URL=https://help.dayonecitizen.com` and redeploy
+   production. Then, in the `star-citizen-help` project's Domains, set
+   **both** `starcitizenhelp.com` and `www.starcitizenhelp.com` to **redirect
+   (308) to `https://help.dayonecitizen.com`**. `www` points straight at the new
+   host, not at the apex, so there's no `www` → apex → `help` chain. The code no
+   longer redirects these hosts (Doc's decision 1).
+   - `/glossary` on the new host must already redirect to
+     `https://dayonecitizen.com/glossary` (keep `?q=`); from the old host that's
+     2 hops, which is accepted.
 4. **Verify** with GET, not HEAD (HEAD hides headers):
-   - `https://starcitizenhelp.com/<path>` and `www.` → **301/308 to the same
+   - `https://starcitizenhelp.com/<path>` and `www.` → **one 308 to the same
      path** on the new host, for `/`, `/tools`, `/game-guides/keybinds`,
-     `/updates` and one migrated tranche-1 slug. That last one must chain
-     straight to dayone, not loop.
+     `/updates`. `www` must land on `help.dayonecitizen.com` in one hop, not via
+     the apex.
+   - The special cases take 2 hops and must not loop: one tranche-1 slug (→
+     dayone), `/game-guides/1` (→ `/game-guides/ship-equipment`) and
+     `/glossary` (→ dayone glossary).
+   - `star-citizen-help.vercel.app` still 308s to the new host.
    - New host: self-referencing canonical, og:url, JSON-LD urls, sitemap.xml,
      robots.txt, `/llms.txt` all on the new host.
    - IndexNow key file is served at the new host (GET the key URL on
@@ -280,22 +409,35 @@ CIG's deadline forces it.
    - `npm run deep-diag` (after the script updates in step 7).
    - Footer on the new host: fan-site disclaimer, RSI link, and affiliate
      disclosure all visible (P0.6).
+   - `/about` and `/llms.txt` show "Formerly at starcitizenhelp.com"; the
+     homepage WebSite JSON-LD has `url` = the new host and no old domain in
+     `sameAs` (P0.14).
+4b. **After each domain or redirect change** (the env flip, each Vercel domain
+   redirect, and later any rule change): run `npm run site-health` and
+   `npm run deep-diag` and check:
+   - exactly one site-name suffix in each `<title>`;
+   - the sitemap lists canonical URLs that return 200 only (no redirects);
+   - the `star-citizen-help.vercel.app` 308 guard still works;
+   - the referral code shows only on `/enlist`.
 5. **Search engines** (SEO desk review 2026-12-01: Google Change of Address
    and Bing Site Move run **the same morning**, and **only after step 4's
    redirect checks pass with real page loads**):
-   - GSC: add the URL-prefix property for the new host. Submit
-     `/sitemap.xml`. **Change of Address** from `sc-domain:starcitizenhelp.com`
-     → new property (or the P0.4 fallback). Request Indexing on the top 10
-     pages.
-   - BWT: add + verify the new host. Run the **Site Move** tool (old → new).
-     Submit the sitemap.
+   - GSC (properties already added under P0.16): **submit the new
+     `/sitemap.xml` first**, then file **Change of Address** from
+     `sc-domain:starcitizenhelp.com` → `https://help.dayonecitizen.com/`, and a
+     separate one from `https://www.starcitizenhelp.com/`. Leave the old
+     sitemap submitted. Request Indexing on the top 10 pages. (P0.4 fallback if
+     GSC refuses.)
+   - BWT (**required**, about 1,059 clicks a month): new host already
+     verified (P0.16). Run the **Site Move** tool (old → new). Submit the
+     sitemap.
    - IndexNow: ping every URL on the new host. Also ping the old URLs, so
-     Bing re-crawls them and sees the 301s.
-   - Keep the old GSC/BWT properties forever; that's where the 301s get
+     Bing re-crawls them and sees the 301/308s.
+   - Keep the old GSC/BWT properties forever; that's where the 301/308s get
      monitored.
 6. **AI-citation mitigation:** most AI assistants (ChatGPT search, Copilot)
    draw on Bing's index, so the BWT Site Move + IndexNow pings are the main
-   lever. The 301s mean live fetches of old URLs still land on the right
+   lever. The 301/308s mean live fetches of old URLs still land on the right
    page. `llms.txt` on the new host lists new URLs automatically (P0.1).
 7. **Workspace scripts** (replace the starcitizenhelp entries, or add the new
    host next to them):
@@ -317,7 +459,7 @@ CIG's deadline forces it.
      `help.dayonecitizen.com/game-guides/…` page and drop them from the dayone
      sitemap (the keybinds pattern). They duplicate the SCH guides, and Google
      had never crawled them as of 10/29. Held until move day so the canonical
-     doesn't need a second repoint. Keep them as pages (no 301) so dayone's
+     doesn't need a second repoint. Keep them as pages (no 301/308) so dayone's
      Beyond the Basics flow still works for readers.
    - **Out of date as of 2026-12-01 (Grok audit; Search Console Nov 1–28):**
      Google now crawls and shows dayone's Beyond the Basics guides.
@@ -329,20 +471,25 @@ CIG's deadline forces it.
      not the SCH one.
    - **Decide before move day:** for each dayone guide that duplicates an SCH
      guide (the three above plus any of these four), choose a cross-domain
-     canonical (Google may ignore it, as with keybinds) or a 301 to the
+     canonical (Google may ignore it, as with keybinds) or a 301/308 to the
      `help.dayonecitizen.com` page (breaks dayone's Beyond the Basics flow for
      readers). List the duplicates first. This note does not change the move
      date or the plan.
-   - **Glossary (P0.8):** the SCH glossary PR is already merged (target mid-December, decision 5). On move day, confirm redirects for both
-     `starcitizenhelp.com/glossary` and `help.dayonecitizen.com/glossary`
-     straight to `https://dayonecitizen.com/glossary` (keep `?q=`; browsers
-     carry `#term-…` across the redirect on their own). Put that rule before the generic host redirect so the old
-     URL doesn't chain through the new host.
+   - **Glossary (P0.8):** the SCH glossary PR should be merged by now (target
+     mid-December, decision 5; **not merged as of 2026-12-13**, see P0.8).
+     On move day, confirm `help.dayonecitizen.com/glossary` redirects to
+     `https://dayonecitizen.com/glossary` (keep `?q=`; browsers carry
+     `#term-…` across the redirect on their own). `starcitizenhelp.com/glossary`
+     reaches it in 2 hops through the Vercel domain redirect; that's accepted
+     (Doc's decision 1).
    - **Network body links to SCH**: point them straight at the new host so they
-     don't ride a 301. Grep every site repo for `starcitizenhelp.com`. Bing
+     don't ride a 301/308. Grep every site repo for `starcitizenhelp.com`. Bing
      already counts freeflyevent's 3 (P0.7). Other network sites' links count
      too, even if Bing hasn't seen them.
    - `cta-report.mjs`: treat both hostnames as one site in per-site rollups.
+   - Network files that name `starcitizenhelp.com` (2026-12-01 count): dayone 7,
+     freeflyevent 4, scripts 5, gsc-mcp-server 11, dashboard 2. These go in the
+     pre-staged PRs (P0.17).
    - SCH repo: `.github/workflows/guide-drift.yml:76` (live-page URL),
      user-agent strings in `scripts/patch_notes.py:52` and
      `scripts/guide_drift.py:36`
@@ -351,13 +498,14 @@ CIG's deadline forces it.
 9. **Reply to CIG** (if they triggered the move) with the new hostname and the
    date the old one started redirecting.
 
-**Rollback:** set the env var back, disable the P0.2 rules, and redeploy. Do
+**Rollback:** remove the two Vercel domain redirects (old apex serves the site
+again, `www` back to its 308 to the apex), set the env var back, and redeploy. Do
 not roll back after day 3 or so: once Google has processed a Change of
 Address, reversing it costs more than waiting.
 
 ## Phase 2: aftercare
 
-- Day 1–7: watch daily that the old URLs 301 correctly; run `npm run site-health`.
+- Day 1–7: watch daily that the old URLs 301/308 correctly; run `npm run site-health`.
 - Week 1: email commrelay.fr asking them to update their link to the new host
   (the only external editorial link, P0.7). Doc sends it; it's outward-facing.
 - Weekly for 8 weeks, then at week 10 and month 6: **primary = average Google
@@ -372,7 +520,7 @@ Address, reversing it costs more than waiting.
 - Keep starcitizenhelp.com renewed and redirecting **for as long as the network
   runs** (SEO desk review 2026-12-01; was "at least 2–3 years"). Change of
   Address only associates the two sites for 180 days, and old AI citations
-  need the 301s to keep resolving. Residual risk: the domain contains "Star
+  need the 301/308s to keep resolving. Residual risk: the domain contains "Star
   Citizen"; if CIG asks, letting it lapse is the fallback.
 
 **Tracking risk:** the Search Console API token keeps expiring (again on
@@ -384,13 +532,42 @@ a manual sign-in, and a missed one leaves a gap in the 10-week record.
   crawl shifts in 1–2 weeks, rankings fluctuate through weeks 3–8, most queries
   resettle in about 10 weeks, stubborn gaps close by 3–6 months. July's
   ~10 weeks is the planning figure for the messy case, not the ceiling.
-- **Bing:** follows 301s but refreshes more slowly. Budget a few extra weeks.
+- **Bing:** follows 301/308s but refreshes more slowly. Budget a few extra weeks.
   Run Site Move and submit the new host in BWT.
 - **AI citations (the weak leg):** the ~13K fetches were tied to the old
   hostname, and ChatGPT/Perplexity/etc. have no Change of Address. Some follow
   the redirect and re-cite the new URL. Others keep quoting the old host until
   a fresh fetch replaces it. Expect a sharper drop than Google and a less
   predictable return, measured in months.
+
+## Risks (moved here from the 2026-12-01 review packet)
+
+| Risk | Likelihood / impact | Mitigation |
+|---|---|---|
+| AI-citation loss (about 13K fetches / 11.1K citations tied to the old hostname, Aug 2026) | High / medium | BWT Site Move + IndexNow; 301/308s for as long as the network runs; llms.txt on the new host with "Formerly at starcitizenhelp.com" |
+| Ranking dip longer than ~10 weeks | Medium / medium | 1:1 paths, redirects verified before Change of Address, content frozen 2 weeks before |
+| Monitoring blind spots: the GSC API token keeps expiring | High / medium | P0.10 service account; until then, a manual re-auth before every weekly checkpoint |
+| Canonical hijack (747live) on not-yet-recrawled URLs | Low–medium / high | Canonical header (P0.5) + hijack audits at weeks 2 and 6 |
+| Redirect chains/loops (tranche-1 slugs, glossary, phase-out domains) | Low / medium | Vercel domain 308s straight to the new host; ~15 special cases take 2 hops (accepted); phase-out targets dayone only; GET-based checks (step 4) |
+| Old domain still contains "Star Citizen" | Low / medium | Keep it redirecting; if CIG asks, letting it lapse is the fallback |
+| Old domain lapses by accident | Low / severe | P0.3 hard blocker: GoDaddy auto-renew confirmed, multi-year |
+| Site name "StarCitizenHelp" also restricted | Low / medium | P0.15 policy re-read before move day |
+| GitHub abuse detection on a burst of move-day pushes | Low / severe | P0.17: pre-staged PRs, one repo at a time |
+| Contact email dead | Unknown / low | P0.9 before the move |
+| Subdomain treated as a separate site (no authority from dayone) | Certain / low | Expected and accepted; the goal is to keep SCH's rankings |
+| CIG contact before January | Low / medium | Break-glass: same runbook, one working day |
+
+## Doc's to-do before move day
+
+- [ ] Confirm in GoDaddy that `starcitizenhelp.com` auto-renews, and extend it multi-year (P0.3, hard blocker).
+- [ ] Approve and merge the glossary PRs, dayone #256 then SCH #117, before 22 Dec (P0.8).
+- [ ] Approve the SCH pre-move PR (redirects, brand, old-domain fixes, guide-drift) (P0.1, P0.14).
+- [ ] Re-read RSI's Fan Site policy on site names (P0.15).
+- [ ] Add the two GSC URL-prefix properties and the BWT site (P0.16).
+- [ ] List off-site links you control that point at starcitizenhelp.com (P0.11).
+- [ ] Grant the GSC service account, or accept manual re-auth during recovery (P0.10).
+- [ ] Contact email change (P0.9).
+- [ ] 30 December: confirm 5 January or switch to 6 January (P0.13).
 
 ## Execution log
 

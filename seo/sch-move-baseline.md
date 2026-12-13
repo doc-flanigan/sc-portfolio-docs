@@ -68,6 +68,20 @@ Selection rule: each guide's top non-brand query by impressions among queries na
 
 **Reference values for this window:** simple mean position **7.55**; impression-weighted **7.59**; the 10 queries = 5 clicks / 1,473 impressions. Page totals in the same window: quantum travel 12 clicks / 12.8K impressions, error codes 88 / 9.72K, system requirements 53 / 9.58K, shops 99 / 9.31K, adding friends 31 / 5.35K, medical 9 / 4.48K, call your ship 5 / 2.43K. Other 4226 variants on the error-codes page ("code 4226 star citizen" 119 impressions, position 9.8; "star citizen error 4226" 62, 8.9) are not in the list.
 
+## 28-day GSC baseline, Nov 10 – Dec 9, 2026 (recorded 2026-12-13)
+
+Figures supplied by Doc on 2026-12-13 (from Search Console, `sc-domain:starcitizenhelp.com`, web search, 28 days Nov 10 – Dec 9). Not re-pulled here: the API token is the P0.10 risk, and this session had no Search Console access.
+
+| Metric | Value |
+|---|---:|
+| Clicks | 2,094 |
+| Impressions | 138,907 |
+| Average position | 6.64 |
+
+Top pages by clicks: `/game-guides/ccu-chains` 846, `/game-guides/keybinds` 386, `/tools` 337.
+
+This is the last full window before the 22 Dec content freeze. It doesn't replace the move-day re-pull below, and it isn't a Group A / Group B reading.
+
 ## Move-day baseline (fill on move day, step 1)
 
 Re-pull both groups for the **28 days before move day** (about Dec 8, 2026 – Jan 4, 2027) and record them here as the "before" numbers. Today's numbers above are the reference only. Positions are simple means (impression-weighted in brackets).
@@ -75,6 +89,7 @@ Re-pull both groups for the **28 days before move day** (about Dec 8, 2026 – J
 | Window | Group A position | Group B position | Total SCH clicks (old + new) | Notes |
 |---|---:|---:|---:|---|
 | Reference: ~Nov 2–29, 2026 | 4.59 (4.98) | 7.55 (7.59) | 2,070 | pulled 2026-12-01 |
+| Reference: Nov 10 – Dec 9, 2026 | | | 2,094 | Doc's figures 2026-12-13; whole-property avg position 6.64 |
 | Before move: 28 days to move day | | | | |
 | Week 2 | | | | |
 | Week 6 | | | | |
