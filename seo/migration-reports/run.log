@@ -209,3 +209,157 @@ Saved: E:\Claude Code\sc-portfolio\docs\seo\migration-reports\2026-10-02.md
 - no GA4 rows for these paths in the window
 
 Saved: E:\Claude Code\sc-portfolio\docs\seo\migration-reports\2026-10-09.md
+# SCH → dayonecitizen migration report — 2026-10-16
+
+## Redirects
+- ✅ https://starcitizenhelp.com/game-guides/party-management → 308 https://dayonecitizen.com/beyond-the-basics/party-management
+- ✅ https://starcitizenhelp.com/game-guides/inventory-management → 308 https://dayonecitizen.com/beyond-the-basics/inventory-management
+- ❌ BROKEN https://starcitizenhelp.com/game-guides/is-star-citizen-worth-it → 308 https://dayonecitizen.com/day-one-citizen/worth-buying
+
+## Target indexing (dayonecitizen)
+- /beyond-the-basics/party-management: INDEXED ✅ (last crawl 2026-10-06)
+- /beyond-the-basics/inventory-management: INDEXED ✅ (last crawl 2026-10-08)
+- https://freeflyevent.com/should-i-buy: inspection error You do not own this site, or the inspected URL is not part of this property.
+
+## Search analytics (7d vs prior 7d, 2-day lag)
+### party-management
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 1→4, impr 336→1100, pos 6.8→7.4
+- transfer signal: impressions moving to dayone ✅
+### inventory-management
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 2→2, impr 517→637, pos 6.7→6.9
+- transfer signal: impressions moving to dayone ✅
+### should-i-buy
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 0→0, impr 0→0, pos 0→0
+- transfer signal: not visible yet
+
+## GA4 traffic (7d vs prior 7d)
+- no GA4 rows for these paths in the window
+
+Saved: E:\Claude Code\sc-portfolio\docs\seo\migration-reports\2026-10-16.md
+# SCH → dayonecitizen migration report — 2026-10-23
+
+## Redirects
+- ✅ https://starcitizenhelp.com/game-guides/party-management → 308 https://dayonecitizen.com/beyond-the-basics/party-management
+- ✅ https://starcitizenhelp.com/game-guides/inventory-management → 308 https://dayonecitizen.com/beyond-the-basics/inventory-management
+- ❌ BROKEN https://starcitizenhelp.com/game-guides/is-star-citizen-worth-it → 308 https://dayonecitizen.com/day-one-citizen/worth-buying
+
+## Target indexing (dayonecitizen)
+- /beyond-the-basics/party-management: INDEXED ✅ (last crawl 2026-10-22)
+- /beyond-the-basics/inventory-management: INDEXED ✅ (last crawl 2026-10-08)
+- https://freeflyevent.com/should-i-buy: inspection error You do not own this site, or the inspected URL is not part of this property.
+
+## Search analytics (7d vs prior 7d, 2-day lag)
+### party-management
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 4→6, impr 1100→1037, pos 7.4→7.1
+- transfer signal: not visible yet
+### inventory-management
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 2→0, impr 637→768, pos 6.9→7.1
+- transfer signal: impressions moving to dayone ✅
+### should-i-buy
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 0→0, impr 0→0, pos 0→0
+- transfer signal: not visible yet
+
+## GA4 traffic (7d vs prior 7d)
+- no GA4 rows for these paths in the window
+
+Saved: E:\Claude Code\sc-portfolio\docs\seo\migration-reports\2026-10-23.md
+# SCH → dayonecitizen migration report — 2026-10-30
+
+## Redirects
+- ✅ https://starcitizenhelp.com/game-guides/party-management → 308 https://dayonecitizen.com/beyond-the-basics/party-management
+- ✅ https://starcitizenhelp.com/game-guides/inventory-management → 308 https://dayonecitizen.com/beyond-the-basics/inventory-management
+- ❌ BROKEN https://starcitizenhelp.com/game-guides/is-star-citizen-worth-it → 308 https://dayonecitizen.com/day-one-citizen/worth-buying
+
+## Target indexing (dayonecitizen)
+- /beyond-the-basics/party-management: INDEXED ✅ (last crawl 2026-10-23)
+- /beyond-the-basics/inventory-management: INDEXED ✅ (last crawl 2026-10-28)
+- https://freeflyevent.com/should-i-buy: inspection error You do not own this site, or the inspected URL is not part of this property.
+
+## Search analytics (7d vs prior 7d, 2-day lag)
+### party-management
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 6→3, impr 1037→796, pos 7.1→7.1
+- transfer signal: not visible yet
+### inventory-management
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 0→7, impr 768→898, pos 7.1→7.2
+- transfer signal: impressions moving to dayone ✅
+### should-i-buy
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 0→0, impr 0→0, pos 0→0
+- transfer signal: not visible yet
+
+## GA4 traffic (7d vs prior 7d)
+- no GA4 rows for these paths in the window
+
+Saved: E:\Claude Code\sc-portfolio\docs\seo\migration-reports\2026-10-30.md
+FAILED: invalid_grant
+FAILED: invalid_grant
+FAILED: invalid_grant
+FAILED: invalid_grant
+# SCH → dayonecitizen migration report — 2026-12-04
+
+## Redirects
+- ✅ https://starcitizenhelp.com/game-guides/party-management → 308 https://dayonecitizen.com/beyond-the-basics/party-management
+- ✅ https://starcitizenhelp.com/game-guides/inventory-management → 308 https://dayonecitizen.com/beyond-the-basics/inventory-management
+- ❌ BROKEN https://starcitizenhelp.com/game-guides/is-star-citizen-worth-it → 308 https://dayonecitizen.com/day-one-citizen/worth-buying
+
+## Target indexing (dayonecitizen)
+- /beyond-the-basics/party-management: INDEXED ✅ (last crawl 2026-12-04)
+- /beyond-the-basics/inventory-management: INDEXED ✅ (last crawl 2026-11-23)
+- https://freeflyevent.com/should-i-buy: inspection error You do not own this site, or the inspected URL is not part of this property.
+
+## Search analytics (7d vs prior 7d, 2-day lag)
+### party-management
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 3→3, impr 684→676, pos 5.2→4.8
+- transfer signal: not visible yet
+### inventory-management
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 5→3, impr 1828→1911, pos 6→7.4
+- transfer signal: impressions moving to dayone ✅
+### should-i-buy
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 0→0, impr 0→0, pos 0→0
+- transfer signal: not visible yet
+
+## GA4 traffic (7d vs prior 7d)
+- no GA4 rows for these paths in the window
+
+Saved: E:\Claude Code\sc-portfolio\docs\seo\migration-reports\2026-12-04.md
+# SCH → dayonecitizen migration report — 2026-12-11
+
+## Redirects
+- ✅ https://starcitizenhelp.com/game-guides/party-management → 308 https://dayonecitizen.com/beyond-the-basics/party-management
+- ✅ https://starcitizenhelp.com/game-guides/inventory-management → 308 https://dayonecitizen.com/beyond-the-basics/inventory-management
+- ❌ BROKEN https://starcitizenhelp.com/game-guides/is-star-citizen-worth-it → 308 https://dayonecitizen.com/day-one-citizen/worth-buying
+
+## Target indexing (dayonecitizen)
+- /beyond-the-basics/party-management: INDEXED ✅ (last crawl 2026-12-11)
+- /beyond-the-basics/inventory-management: INDEXED ✅ (last crawl 2026-12-06)
+- https://freeflyevent.com/should-i-buy: inspection error You do not own this site, or the inspected URL is not part of this property.
+
+## Search analytics (7d vs prior 7d, 2-day lag)
+### party-management
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 3→1, impr 676→724, pos 4.8→5.2
+- transfer signal: impressions moving to dayone ✅
+### inventory-management
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 3→8, impr 1911→1629, pos 7.4→6.1
+- transfer signal: not visible yet
+### should-i-buy
+- SCH (old URL):  clicks 0→0, impr 0→0, pos 0→0
+- dayone (new):   clicks 0→0, impr 0→0, pos 0→0
+- transfer signal: not visible yet
+
+## GA4 traffic (7d vs prior 7d)
+- no GA4 rows for these paths in the window
+
+Saved: E:\Claude Code\sc-portfolio\docs\seo\migration-reports\2026-12-11.md
