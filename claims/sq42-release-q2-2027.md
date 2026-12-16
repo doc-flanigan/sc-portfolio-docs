@@ -19,5 +19,7 @@ Exact phrase: "We have taken a look at the release windows at the start of 2027,
 **2026-12-16: superseded by an exact date.** CIG announced June 30, 2027 (sq42-release-date-2027-06-30), the last
 day of this window. This claim stays verified as history (the August letter did set Q2 2027), but no page should
 present "Q2 2027, no exact day" as the current status any more. Current-status copy cites the date claim; the
-usage lines above were rewritten to the date on iheldtheline 2026-12-16. Other sites in the usage list still need the
-flip (bestspacesim /is-star-citizen-a-scam, highestfundedgame.com /).
+usage lines above were rewritten to the date on iheldtheline 2026-12-16. Same day the rest of the network was flipped:
+bestspacesim /is-star-citizen-a-scam (e6d82c1), dayone Steam pages EN + DE, glossary, llms.txt (1cae003),
+freeflyevent /is-star-citizen-free (c686200). highestfundedgame.com now 308-redirects to dayonecitizen.com, so
+its homepage FAQ line is no longer served; its usage line above is dead and was left unedited in the repo.

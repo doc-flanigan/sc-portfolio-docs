@@ -19,6 +19,10 @@ usage:
   - iheldtheline.com /news — entry dated 2026-12-16 (slug squadron-42-release-date-announced)
   - iheldtheline.com /videos — Official Release Date Trailer entry
   - iheldtheline.com — footer line, sidebar Quick Facts, site description, /llms.txt
+  - dayonecitizen.com /day-one-citizen/is-star-citizen-on-steam + /de/star-citizen-auf-steam — "Is Squadron 42 on Steam?" section + FAQ (dayone 1cae003, 2026-12-16)
+  - dayonecitizen.com /glossary — Squadron 42 entry; /llms.txt Steam line (dayone 1cae003)
+  - freeflyevent.com /is-star-citizen-free — Steam FAQ + body line (ffe c686200)
+  - bestspacesim.com /is-star-citizen-a-scam — "will it ever be finished" FAQ + answer list (bss e6d82c1)
 ---
 
 Verified 2026-12-16 (about 17:00 UTC), the day of the announcement, against three official CIG
