@@ -5,7 +5,7 @@ status: verified
 sources:
   - https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman
   - https://support.robertsspaceindustries.com/hc/en-us/articles/360042914633-Where-can-I-download-Squadron-42
-lastVerified: 2026-12-01
+lastVerified: 2026-12-16
 usage:
   - iheldtheline.com (release-date, FAQ, worth-buying) — updated 2026-08-27; re-check other sites citing sq42-launch-window-2026
   - bestspacesim.com /is-star-citizen-a-scam — release-window context + FAQ (bestspacesim-site PR #5, 2026-10-02)
@@ -15,3 +15,9 @@ usage:
 ---
 
 Exact phrase: "We have taken a look at the release windows at the start of 2027, and decided that Q2 provides a better time for Squadron 42 to release." Supersedes the 2026 target in sq42-launch-window-2026 and sq42-content-complete-may-2026-letter. Phrase as a window, never a date.
+
+**2026-12-16: superseded by an exact date.** CIG announced June 30, 2027 (sq42-release-date-2027-06-30), the last
+day of this window. This claim stays verified as history (the August letter did set Q2 2027), but no page should
+present "Q2 2027, no exact day" as the current status any more. Current-status copy cites the date claim; the
+usage lines above were rewritten to the date on iheldtheline 2026-12-16. Other sites in the usage list still need the
+flip (bestspacesim /is-star-citizen-a-scam, highestfundedgame.com /).

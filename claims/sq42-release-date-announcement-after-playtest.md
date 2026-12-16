@@ -4,7 +4,7 @@ claim: "In the August 27, 2026 Letter from the Chairman, CIG said it would make 
 status: verified
 sources:
   - https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman
-lastVerified: 2026-10-09
+lastVerified: 2026-12-16
 usage:
   - iheldtheline.com /playtest-event — "What CIG said comes next" section + FAQ
   - iheldtheline.com /release-date — "when will the date be announced" answer
@@ -24,3 +24,7 @@ the moment CIG publishes one. The Q2 2027 window (sq42-release-q2-2027) stands u
 Unofficial coverage (creator videos, Reddit reports, wiki stub "Squadron 42 Manchester
 event") exists from 2026-10-09 but is not an official source — do not cite it for facts
 about what was played or for how long.
+
+**2026-12-16: fulfilled.** CIG announced the June 30, 2027 release date on December 16, 2026, about two months
+after the playtest (sq42-release-date-2027-06-30). Phrase this claim in the past tense from now on ("CIG said a
+date would follow shortly afterwards; it announced June 30, 2027 on December 16"). Don't call it late or on time.
