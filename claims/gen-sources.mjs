@@ -1,10 +1,15 @@
 // Generate a per-route "Sources" manifest for one site from the claims ledger.
 //
 // Usage:
-//   node docs/claims/gen-sources.mjs <domain> <outfile.json> [--include-unverifiable]
+//   node docs/claims/gen-sources.mjs <domain[,alias...]> <outfile.json> [--include-unverifiable]
 // Example:
 //   node docs/claims/gen-sources.mjs freeflyevent.com \
 //     freeflyevent-site/src/data/page-sources.generated.json
+//
+// <domain> may be a comma-separated list (first = the site's current host),
+// e.g. "help.dayonecitizen.com,starcitizenhelp.com" during the SCH move, so
+// usage lines written under either host still count. The manifest's `domain`
+// field is the first entry.
 //
 // Reads every claim file in docs/claims/, finds usage lines for <domain>,
 // extracts the public route(s) each claim appears on, and emits a JSON map
@@ -19,7 +24,9 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const dir = dirname(fileURLToPath(import.meta.url));
-const [domain, outfile] = process.argv.slice(2);
+const [domainArg, outfile] = process.argv.slice(2);
+const domains = (domainArg || '').split(',').map((d) => d.trim()).filter(Boolean);
+const domain = domains[0];
 const includeUnverifiable = process.argv.includes('--include-unverifiable');
 
 if (!domain || !outfile) {
@@ -91,7 +98,7 @@ for (const f of readdirSync(dir)) {
   if (!claim) continue;
   if (claim.status !== 'verified' && !(includeUnverifiable && claim.status === 'unverifiable')) continue;
   const hit = new Set();
-  for (const u of claim.usage) for (const r of routesFor(u, domain)) hit.add(r);
+  for (const u of claim.usage) for (const d of domains) for (const r of routesFor(u, d)) hit.add(r);
   if (!hit.size) continue;
   claimCount++;
   const entry = { id: claim.id, claim: claim.claim, status: claim.status, sources: claim.sources };
