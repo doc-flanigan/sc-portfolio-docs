@@ -5,6 +5,7 @@ status: verified
 sources:
   - https://robertsspaceindustries.com/pledge/Standalone-Ships/Liberator-10-Year-Warbond
   - https://robertsspaceindustries.com/pledge/Standalone-Ships/Liberator-10-Year
+  - https://robertsspaceindustries.com/pledge/Standalone-Ships/Liberator-2-Year-Warbond
 lastVerified: 2026-11-21
 usage:
   - dayonecitizen.com /fact-check — public fact-check entry
