@@ -4,7 +4,8 @@ claim: "The Galaxy 10-Year standalone pledge (the standard listing, not the Warb
 status: verified
 sources:
   - https://robertsspaceindustries.com/pledge/Standalone-Ships/Galaxy-10-Year
-lastVerified: 2026-11-14
+  - https://robertsspaceindustries.com/pledge/Standalone-Ships/Galaxy
+lastVerified: 2026-12-22
 usage:
   - dayonecitizen.com /fact-check — public fact-check entry
 ---
