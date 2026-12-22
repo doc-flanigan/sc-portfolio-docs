@@ -1,6 +1,6 @@
 ---
 id: current-alpha-version-4-10-2
-claim: "The current live Star Citizen build is Alpha 4.10.2, released October 9, 2026 as build 4.10.2-LIVE.12881860; its release notes list Long Term Persistence as preserved (no wipe), with new accounts starting on 20,000 aUEC."
+claim: "Star Citizen Alpha 4.10.2 was released October 9, 2026 as build 4.10.2-LIVE.12881860; its release notes list Long Term Persistence as preserved (no wipe), with new accounts starting on 20,000 aUEC. Superseded as the live build by Alpha 4.10.3 on November 12, 2026."
 status: verified
 sources:
   - https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21351-Star-Citizen-Alpha-4102
@@ -15,7 +15,8 @@ usage:
 ---
 
 **SUPERSEDED 2026-11-12 by current-alpha-version-4-10-3** (kept as history because "did
-4.10.2 wipe" answers still render; do not cite as the current build).
+4.10.2 wipe" answers still render; do not cite as the current build). Claim text rewritten to
+the historical form on 2026-12-22 (5.0 release pass) so /fact-check no longer shows it as current.
 
 Flipped 2026-10-09, the day of release (supersedes current-alpha-version-4-10-1, retained as
 history because "did 4.10.1 wipe" answers still render). First release pass on time: the
