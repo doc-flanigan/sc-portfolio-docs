@@ -4,6 +4,7 @@ claim: "The Galaxy Med Bay Module adds a full medical suite to the RSI Galaxy, t
 status: verified
 sources:
   - https://robertsspaceindustries.com/pledge/Add-Ons/Galaxy-Med-Bay-Module-10-Year
+  - https://robertsspaceindustries.com/pledge/Add-Ons/Galaxy-Med-Bay-Module
 lastVerified: 2026-11-16
 usage:
   - dayonecitizen.com /fact-check — public fact-check entry
