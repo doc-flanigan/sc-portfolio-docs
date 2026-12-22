@@ -4,7 +4,8 @@ claim: "The Liberator 10 Year standalone ship pledge costs 600 USD in the RSI st
 status: verified
 sources:
   - https://robertsspaceindustries.com/pledge/Standalone-Ships/Liberator-10-Year
-lastVerified: 2026-11-21
+  - https://robertsspaceindustries.com/pledge/Standalone-Ships/Liberator
+lastVerified: 2026-12-22
 usage:
   - dayonecitizen.com /fact-check — public fact-check entry
 ---
