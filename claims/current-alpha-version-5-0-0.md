@@ -8,12 +8,15 @@ lastVerified: 2026-12-22
 usage:
   - starcitizenhelp.com /updates — current-patch header + 5.0 entry + RELEASE_FACTS FAQ + metadata (branch release-pass/alpha-5-0, HOLD until after the Jan 5, 2027 domain move)
   - starcitizenhelp.com /game-guides/star-citizen-redeem-codes, how-to-quantum-travel, how-to-call-your-ship, medical-gameplay, first-days, adding-friends-contacts — "current live patch is Alpha 5.0" version notes (same branch, same hold)
+  - starcitizenhelp.com /updates — "What changed in Alpha 5.0" box (same branch, same hold)
+  - starcitizenhelp.com /game-guides/keybinds — "What changed in the default controls: Alpha 5.0" (release-notes list; same branch, same hold)
+  - dayonecitizen.com — LIVE_BUILD constant (src/data/live-build.ts) feeds the "latest update" lines on the pages below
   - dayonecitizen.com /day-one-citizen/next-wipe — next-wipe answer + "did 5.0 wipe" answer + metadata
   - dayonecitizen.com /day-one-citizen/buying-the-game — "20,000 aUEC as of Alpha 5.0" line
   - dayonecitizen.com /day-one-citizen/first-launch — "20,000 aUEC as of Alpha 5.0" line + version check note
   - dayonecitizen.com /de/lohnt-sich-star-citizen — current-version text + FAQ (German)
   - bestspacesim.com /star-citizen, /is-star-citizen-worth-it, /star-citizen-player-count, /is-star-citizen-a-scam — "current live build" copy
-  - bestspacesim.com — /star-citizen-vs/<game> comparison pages: LIVE_BUILD / LIVE_BUILD_DATE constants (src/app/star-citizen-vs/[slug]/page.tsx)
+  - bestspacesim.com — /star-citizen-vs/<game> comparison pages; all bestspacesim mentions read the LIVE_BUILD constant (src/data/live-build.ts)
   - StarCitizenHelp-live/src/data/patch-status.ts — LIVE_VERSION (machine-owned; already '5.0')
 ---
 
@@ -38,8 +41,10 @@ twenty crashes, hangs, fatal errors and data faults" fixed.
 
 Controls note: "Operator mode toggles for mining, salvage, refueling, scanning, quantum, missiles,
 guns and flight now activate when you release the key rather than when you press it." The
-quantum-travel-sequence claim ("In current Star Citizen (Alpha 4.10)…") was NOT relabelled for
-5.0 — re-check it against the RSI KB / in game first.
+quantum-travel-sequence claim no longer says "In current Star Citizen (Alpha 4.10)": it now says
+the steps were last checked in Alpha 4.10.2 and that the 5.0 notes list no change to them beyond
+that release-to-trigger change (follow-up, 2026-12-22). The B-hold timing still needs a check in
+a 5.0 build before that claim can be pinned to 5.0.
 
 Next in PTU: not checked. Version-dependent — on the next release, re-check the LIVE notes,
 flip this claim, update every usage page above, and end with sync-claims + gen-sources + deploy.
