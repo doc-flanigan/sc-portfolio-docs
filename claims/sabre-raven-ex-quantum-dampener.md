@@ -6,7 +6,7 @@ sources:
   - https://robertsspaceindustries.com/pledge/Standalone-Ships/Sabre-Raven-EX-Warbond
   - https://robertsspaceindustries.com/pledge/Standalone-Ships/Sabre-Raven-EX
   - https://robertsspaceindustries.com/comm-link/transmission/21332-Aegis-Sabre-Raven-EX
-lastVerified: 2026-09-27
+lastVerified: 2026-12-24
 usage:
   - dayonecitizen.com /fact-check — public fact-check entry
 ---
