@@ -4,7 +4,7 @@ claim: "Loaner ships are temporary — once a pledged ship becomes Flight Ready,
 status: verified
 sources:
   - https://support.robertsspaceindustries.com/hc/en-us/articles/360003093114-Loaner-Ship-Matrix
-lastVerified: 2026-11-12
+lastVerified: 2026-12-25
 usage:
   - dayonecitizen.com /fact-check — public fact-check entry
 ---
