@@ -4,7 +4,7 @@ claim: "A valid game package is required for loaner ships to be granted to an ac
 status: verified
 sources:
   - https://support.robertsspaceindustries.com/hc/en-us/articles/360003093114-Loaner-Ship-Matrix
-lastVerified: 2026-12-25
+lastVerified: 2026-12-26
 usage:
   - dayonecitizen.com /fact-check — public fact-check entry
 ---
