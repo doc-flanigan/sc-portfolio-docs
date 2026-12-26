@@ -1,9 +1,10 @@
 ---
 id: current-alpha-version-5-0-0
-claim: "The current live Star Citizen build is Alpha 5.0, released December 18, 2026 as build 5.0.0-LIVE.13459838; its release notes list Long Term Persistence as preserved, with new accounts starting on 20,000 aUEC."
+claim: "The current live Star Citizen build is Alpha 5.0, released December 18, 2026 as build 5.0.0-LIVE.13459838 and updated on December 19 (UTC) to build 5.0.0-LIVE.13468618; its release notes list Long Term Persistence as preserved, with new accounts starting on 20,000 aUEC."
 status: verified
 sources:
   - https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21486-Star-Citizen-Alpha-50
+  - https://status.robertsspaceindustries.com/issues/2026-12-19_live-deployment/index.html
 lastVerified: 2026-12-22
 usage:
   - starcitizenhelp.com /updates — current-patch header + 5.0 entry + RELEASE_FACTS FAQ + metadata (branch release-pass/alpha-5-0, HOLD until after the Jan 5, 2027 domain move)
@@ -45,6 +46,10 @@ quantum-travel-sequence claim no longer says "In current Star Citizen (Alpha 4.1
 the steps were last checked in Alpha 4.10.2 and that the 5.0 notes list no change to them beyond
 that release-to-trigger change (follow-up, 2026-12-22). The B-hold timing still needs a check in
 a 5.0 build before that claim can be pinned to 5.0.
+
+Later build (read 2026-12-26): the RSI status page says "Star Citizen Alpha 5.0.0-live.13468618 was
+deployed without downtime at 0100 UTC" on 2026-12-19. 13459838 remains the build named in the
+release notes, so "released as build 13459838" copy stays accurate.
 
 Next in PTU: not checked. Version-dependent — on the next release, re-check the LIVE notes,
 flip this claim, update every usage page above, and end with sync-claims + gen-sources + deploy.
