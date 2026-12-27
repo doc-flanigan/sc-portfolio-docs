@@ -4,7 +4,8 @@ claim: "The Zeus Mk II CL 10-Year standalone pledge costs 175 USD."
 status: verified
 sources:
   - https://robertsspaceindustries.com/pledge/Standalone-Ships/Zeus-Mk-II-CL-10-Year
-lastVerified: 2026-11-15
+  - https://robertsspaceindustries.com/pledge/Standalone-Ships/Zeus-Mk-II-CL
+lastVerified: 2026-12-27
 usage:
   - dayonecitizen.com /fact-check — public fact-check entry
 ---
