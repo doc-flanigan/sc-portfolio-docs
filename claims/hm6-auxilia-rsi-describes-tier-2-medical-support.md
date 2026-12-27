@@ -5,6 +5,7 @@ status: verified
 sources:
   - https://robertsspaceindustries.com/pledge/Packs/HM6-Auxilia-MFC-Pack-Warbond
   - https://robertsspaceindustries.com/pledge/Standalone-Ships/HM6-Auxilia-Warbond
+  - https://robertsspaceindustries.com/pledge/Standalone-Ships/HM6-Auxilia
 lastVerified: 2026-12-27
 usage:
   - dayonecitizen.com /fact-check — public fact-check entry
