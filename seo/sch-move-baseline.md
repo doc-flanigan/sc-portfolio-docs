@@ -84,17 +84,17 @@ This is the last full window before the 22 Dec content freeze. It doesn't replac
 
 ## Move-day baseline (fill on move day, step 1)
 
-Re-pull both groups for the **28 days before move day** (about Dec 8, 2026 – Jan 4, 2027) and record them here as the "before" numbers. Today's numbers above are the reference only. Positions are simple means (impression-weighted in brackets).
+Re-pull both groups for the **28 days before move day** (Dec 9, 2026 – Jan 5, 2027 for a 6 January move) and record them here as the "before" numbers. **Recovery is judged against this row, not the November ones:** the November windows include IAE, and weekly Google clicks had fallen from 500–700 to about 230 by 20 December (read 2026-12-23). Search Console finalises days about 3 days late, so re-pull this row once around 9 January. Positions are simple means (impression-weighted in brackets).
 
 | Window | Group A position | Group B position | Total SCH clicks (old + new) | Notes |
 |---|---:|---:|---:|---|
 | Reference: ~Nov 2–29, 2026 | 4.59 (4.98) | 7.55 (7.59) | 2,070 | pulled 2026-12-01 |
 | Reference: Nov 10 – Dec 9, 2026 | | | 2,094 | Doc's figures 2026-12-13; whole-property avg position 6.64 |
 | Before move: 28 days to move day | | | | |
-| Week 2 | | | | |
-| Week 6 | | | | |
-| Week 10 | | | | |
-| Month 6 | | | | |
+| Week 2 (20 Jan) | | | | |
+| Week 6 (17 Feb) | | | | |
+| Week 10 (17 Mar) | | | | |
+| Month 6 (6 Jul) | | | | |
 
 ## Secondary check (not the decision metric)
 
@@ -103,4 +103,4 @@ SCH clicks ÷ (dayonecitizen.com + freeflyevent.com clicks), compared with the s
 ## Related decisions (SEO desk, 2026-12-01)
 
 - **P0.12 resolved:** highestfundedgame.com's Jan 1, 2027 redirect target is **https://dayonecitizen.com/** (homepage). It had only 5 clicks in 3 months, so no new funding page. No phase-out domain redirects to starcitizenhelp.com or help.dayonecitizen.com, so nothing in this baseline chains through the move.
-- **Tracking risk:** the Search Console API token keeps expiring (expired again on 2026-12-01; both lists were read from the web UI). Granting the service account (runbook P0.10) is what makes 10 weeks of checkpoints reliable.
+- **Tracking risk, resolved 2026-12-01:** the Search Console API token used to expire weekly. The service account is granted and the OAuth app is in production (runbook P0.10).
